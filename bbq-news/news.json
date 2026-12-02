@@ -156,18 +156,6 @@
     "ko_by": "gemini"
   },
   {
-    "id": "3e75aa19860f",
-    "source": "Identidad Correntina",
-    "title": "PRESENTACIÓN LEY FIESTA PROVINCIAL DEL ASADO CRIOLLO Y CONCURSO DE ASADORES DE GOYA",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSkRlMExDbW5FeU9PVk5XRGR1Vno4MjdPbnFIYzdkZ3E3aTk4bU1lWHZuSElUVHFIUGtFNlQyZUI5ZHdLMVR0TVFIYlAtNWs0R1FEaHJPZkJHdU5UQjA1a0hkS2pqd3JNclF2NkJ6MGFVWlRObUh1TkhBeGFkNHcxcGozNW1MUURXYTNIYXhnSHlMeElnYU5ZT0UtM0sxYjk4S2ZiT1lsb3BFZmx5OFBhMUhoSVVGMXpRWjBQbXR5YmFDZkdNNFdfM1k2Snd2MVZOVEVqekg3TQ?oc=5",
-    "query": "Asado Chile",
-    "published_at": "2026-11-27T22:16:32+00:00",
-    "time": "22:16",
-    "date": "2026-11-27",
-    "title_ko": "고야 크리올로 아사도 주 축제 및 아사도르 대회 법안 발표",
-    "ko_by": "gemini"
-  },
-  {
     "id": "613721312191",
     "source": "Orlando Gonzalez",
     "title": "Arena Churrasco leva gastronomia e acervo do Bravura Park ao Festival Pé Vermelho de Maringá",
@@ -177,6 +165,18 @@
     "time": "17:28",
     "date": "2026-11-27",
     "title_ko": "아레나 슈하스케이루, 마링가 페스티벌 페 베르멜류에서 브라부라 파크의 미식과 소장품 선보여",
+    "ko_by": "gemini"
+  },
+  {
+    "id": "3e75aa19860f",
+    "source": "Identidad Correntina",
+    "title": "PRESENTACIÓN LEY FIESTA PROVINCIAL DEL ASADO CRIOLLO Y CONCURSO DE ASADORES DE GOYA",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSkRlMExDbW5FeU9PVk5XRGR1Vno4MjdPbnFIYzdkZ3E3aTk4bU1lWHZuSElUVHFIUGtFNlQyZUI5ZHdLMVR0TVFIYlAtNWs0R1FEaHJPZkJHdU5UQjA1a0hkS2pqd3JNclF2NkJ6MGFVWlRObUh1TkhBeGFkNHcxcGozNW1MUURXYTNIYXhnSHlMeElnYU5ZT0UtM0sxYjk4S2ZiT1lsb3BFZmx5OFBhMUhoSVVGMXpRWjBQbXR5YmFDZkdNNFdfM1k2Snd2MVZOVEVqekg3TQ?oc=5",
+    "query": "Asado Chile",
+    "published_at": "2026-11-27T22:16:32+00:00",
+    "time": "22:16",
+    "date": "2026-11-27",
+    "title_ko": "고야 크리올로 아사도 주 축제 및 아사도르 대회 법안 발표",
     "ko_by": "gemini"
   },
   {
@@ -216,18 +216,6 @@
     "ko_by": "gemini"
   },
   {
-    "id": "b821e6e283f3",
-    "source": "Araraquara News",
-    "title": "Flamengo comemora título do Campeonato Brasileiro com churrasco e camisa especial",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObGdBcEM0czZ3WURJdnctazlnYWtKQUFzZFZpM1JnTEVXa244dURmVWNsanI2bW1pczJPcW93TTVtdDFTV0Y3LW5XYTcyWGlzWHpBSXgxZHhrVE1EZnFJN0ZhODJaSjZLV3VOcE5OV2pMd1RLOUNUY1RkbWdodThfSExVMnpoVkluYVdxMUxleXBQRmg3Zy1nbHhOUDlqV3MwNHQzNjg0Z2pxMUkwRXNKbmZzNjFEdm9fVjlUaG9yQVg?oc=5",
-    "query": "Churrasco Brasil",
-    "published_at": "2026-11-26T21:25:00+00:00",
-    "time": "21:25",
-    "date": "2026-11-26",
-    "title_ko": "플라멩구, 슈하스코와 특별 셔츠로 브라질 챔피언십 우승 자축",
-    "ko_by": "gemini"
-  },
-  {
     "id": "cdf7e4f8e73f",
     "source": "ge",
     "title": "Elenco e comissão técnica do Flamengo fazem churrasco de confraternização após título do Brasileirão",
@@ -237,6 +225,18 @@
     "time": "18:55",
     "date": "2026-11-26",
     "title_ko": "플라멩구 선수단·코칭스태프, 브라질레이랑 우승 후 단합 슈하스코 열어",
+    "ko_by": "gemini"
+  },
+  {
+    "id": "b821e6e283f3",
+    "source": "Araraquara News",
+    "title": "Flamengo comemora título do Campeonato Brasileiro com churrasco e camisa especial",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObGdBcEM0czZ3WURJdnctazlnYWtKQUFzZFZpM1JnTEVXa244dURmVWNsanI2bW1pczJPcW93TTVtdDFTV0Y3LW5XYTcyWGlzWHpBSXgxZHhrVE1EZnFJN0ZhODJaSjZLV3VOcE5OV2pMd1RLOUNUY1RkbWdodThfSExVMnpoVkluYVdxMUxleXBQRmg3Zy1nbHhOUDlqV3MwNHQzNjg0Z2pxMUkwRXNKbmZzNjFEdm9fVjlUaG9yQVg?oc=5",
+    "query": "Churrasco Brasil",
+    "published_at": "2026-11-26T21:25:00+00:00",
+    "time": "21:25",
+    "date": "2026-11-26",
+    "title_ko": "플라멩구, 슈하스코와 특별 셔츠로 브라질 챔피언십 우승 자축",
     "ko_by": "gemini"
   }
 ]
