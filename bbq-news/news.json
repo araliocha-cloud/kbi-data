@@ -1,5 +1,17 @@
 [
   {
+    "id": "47745db600a7",
+    "source": "Paranashop",
+    "title": "Festival Pé Vermelho: Arena Churrasco supera público esperado",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWTZKQUhoSlN4V2tRU0FSOS1Od1NHTTBhOVdyaWE3cFJkdGJ4czE4ZXNWbUtBT3A0d19zSk5SNGtoQ21BTUNia0VKTlNacjlQbUNHb0pIYy1hU25hVEpqbmdZeUl5Q0JUVlB1c1JYTlhOczdOUG5aQnVvN0NFY09jV1NfWnQtbVZPMFlyeTJ1WmVCOHI4OHVTUnpJV1FNSDRoMGE0Mw?oc=5",
+    "query": "Churrasco Brasil",
+    "published_at": "2026-12-02T23:22:43+00:00",
+    "time": "23:22",
+    "date": "2026-12-02",
+    "title_ko": "페스티벌 페 베르멜류: 아레나 슈하스코, 예상 관람객 초과",
+    "ko_by": "gemini"
+  },
+  {
     "id": "4eb6c8467888",
     "source": "Nieuwsblad",
     "title": "Brasschaats barbecueteam The Juice Brothers behaalt zilver en brons op internationale wedstrijd in Chili",
@@ -225,18 +237,6 @@
     "time": "18:55",
     "date": "2026-11-26",
     "title_ko": "플라멩구 선수단·코칭스태프, 브라질레이랑 우승 후 단합 슈하스코 열어",
-    "ko_by": "gemini"
-  },
-  {
-    "id": "b821e6e283f3",
-    "source": "Araraquara News",
-    "title": "Flamengo comemora título do Campeonato Brasileiro com churrasco e camisa especial",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObGdBcEM0czZ3WURJdnctazlnYWtKQUFzZFZpM1JnTEVXa244dURmVWNsanI2bW1pczJPcW93TTVtdDFTV0Y3LW5XYTcyWGlzWHpBSXgxZHhrVE1EZnFJN0ZhODJaSjZLV3VOcE5OV2pMd1RLOUNUY1RkbWdodThfSExVMnpoVkluYVdxMUxleXBQRmg3Zy1nbHhOUDlqV3MwNHQzNjg0Z2pxMUkwRXNKbmZzNjFEdm9fVjlUaG9yQVg?oc=5",
-    "query": "Churrasco Brasil",
-    "published_at": "2026-11-26T21:25:00+00:00",
-    "time": "21:25",
-    "date": "2026-11-26",
-    "title_ko": "플라멩구, 슈하스코와 특별 셔츠로 브라질 챔피언십 우승 자축",
     "ko_by": "gemini"
   }
 ]
