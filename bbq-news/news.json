@@ -1,5 +1,17 @@
 [
   {
+    "id": "4eb6c8467888",
+    "source": "Nieuwsblad",
+    "title": "Brasschaats barbecueteam The Juice Brothers behaalt zilver en brons op internationale wedstrijd in Chili",
+    "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPTk1lbW5PSUVXUzVKQUV2S3hCV3ZqejY3dWpJNno1YjBqQjFua1RfQnMtNG5VdmZfWXZKZTUxZDUyQ3hwcm5RLU9EQTZSaGh2UHBEN08xNWR5U2I4TC1xUV91SlFyZGZtOTNfNGdzZnRONnBfRms5a3B5NTd4NjJhbk5mOWF2VldFT0RlaWVjUWpNRTlqdGxRQVRrc3NnMHZrLUZqOGl1YjFMdUZOS2hTUmRDbXJwOURYNndTNzB4clJxR1J1akRjU205LWhEbTRvVm1tTmh3eUxzWnhkaGVid09xTEY3SDlNczd2blJMNmpDNUczNUduVmlmN1l3VnVraHV1bGxKZ1ZGX2x2dnJOcTVXY2liUzg?oc=5",
+    "query": "Barbecue Nederland",
+    "published_at": "2026-12-02T11:52:28+00:00",
+    "time": "11:52",
+    "date": "2026-12-02",
+    "title_ko": "브라스하트 바비큐팀 '더 주스 브라더스', 칠레 국제대회서 은·동메달 획득",
+    "ko_by": "gemini"
+  },
+  {
     "id": "d1b187b5d198",
     "source": "소셜밸류",
     "title": "아임에코, 서울바비큐페스티벌에 다회용기 약 4만 개 공급…반납시설 분산 운영",
@@ -225,18 +237,6 @@
     "time": "19:05",
     "date": "2026-11-26",
     "title_ko": "힘나시아의 내부: 보카와의 클라우수라 진출전 앞둔 특별 아사도",
-    "ko_by": "gemini"
-  },
-  {
-    "id": "061abc2b4905",
-    "source": "Netfla",
-    "title": "Flamengo reúne elenco e funcionários em churrasco para celebrar título brasileiro",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOVR0RHpTMUxySG9sZmY2ZFRmNGxOcUpRR0RhU2lDSEJKZTNNYzZ3ejZZcklaYV9YUW55cWhtaWd6R3diZHB3MV9VY3JkRVRWS2VhTWI5Rmo1SnQxalc3V3VYbGsyQ1p6N21nTlBVUlZFd0paSTRLMktUMC1rNjFsOHpPU1E1SHY4clJBQXNxcGFqZktyYktCRG5Kc0JGTEx3UEk0?oc=5",
-    "query": "Churrasco Brasil",
-    "published_at": "2026-11-26T19:00:10+00:00",
-    "time": "19:00",
-    "date": "2026-11-26",
-    "title_ko": "플라멩구, 브라질 챔피언십 우승 축하 슈하스코에 선수단·직원 집결",
     "ko_by": "gemini"
   }
 ]
