@@ -132,6 +132,18 @@
     "ko_by": "gemini"
   },
   {
+    "id": "8f10c5725fd6",
+    "source": "Wake Up Singapore",
+    "title": "Hanoi Firebeat World Festival 2026 Brings 100 Chefs Together For Three Days Of International BBQ Competition",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5VME9aaEkxNXliNVU0NEdTZE15SFJHU3BQTENWQjBSaHkySU1GbVhuRHlxZDBaYXREWERDMEU1WHg0UTRJMjhLTDU2TVlnMGFSOVdpaTh0SEVRV2ZWM3BibzFCZw?oc=5",
+    "query": "Barbecue Malaysia",
+    "published_at": "2026-11-29T04:30:18+00:00",
+    "time": "04:30",
+    "date": "2026-11-29",
+    "title_ko": "2026 하노이 파이어비트 월드 페스티벌, 100명의 셰프가 모여 3일간 국제 바비큐 대회를 개최합니다",
+    "ko_by": "fallback"
+  },
+  {
     "id": "48289920173c",
     "source": "LU22 Radio Tandil",
     "title": "Se enciende el fuego: este domingo, 4° Concurso de Asadores en Tandil",
@@ -225,18 +237,6 @@
     "time": "21:25",
     "date": "2026-11-26",
     "title_ko": "플라멩구, 슈하스코와 특별 셔츠로 브라질 챔피언십 우승 자축",
-    "ko_by": "gemini"
-  },
-  {
-    "id": "0ededc663a70",
-    "source": "0221",
-    "title": "La intimidad de Gimnasia: un asado especial antes de jugarse la clasificación ante Boca en el Torneo Clausura",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNUR2aGQ0TUs5LVpwQ3dJZFkxZHhlaTBuTzVCeFVDMEp6Q2ozYmgtVnE5blJNNjdkazFjc0xlLTZpbG9xaHlzWUxTM1NxZDFlOFF1Q3NCY3FRMmU0U2UtdVVITWlpeEgtQVMxQ2dfLWtySkIyVjVJOEhlaXZ2WjZrSFJlYTVlaFdxZTE2UHhaaEgtVnZGd0hvRUpyMFRPNDE3VUVya1B6YUdJUkxWWFZEYXRXLXJidzk1SVBXYU5rdzdpZ2o1c2tZSzFSWFBsSDlE0gHWAUFVX3lxTFBvclJwUUF6blpuSFVXRUJ4TnVzOGZxQTZRZWVuM3d4YWRXUkw1ekoxZG9SZXV0OVBDWFFpQjEzQjNrLUw5dWQwTjA3TVNjSjU2TjRRZnZyNERxVzdjb0F6dDBfNFJMQ2RqamNyOFJVRnJhbDRNTlRUakc3Y2g5cExfalNmR1d0SERBRnpERlFKalV3OUVfazhzaVRXbkhNNC1CR3d6YWpOZnF6RHAyV29hMkh6TXJ3NE5zQTRORk0zVS1URTNKV1o1M2dQUFhhUm1tZlJFOVE?oc=5",
-    "query": "Asado Argentina",
-    "published_at": "2026-11-26T19:05:00+00:00",
-    "time": "19:05",
-    "date": "2026-11-26",
-    "title_ko": "힘나시아의 내부: 보카와의 클라우수라 진출전 앞둔 특별 아사도",
     "ko_by": "gemini"
   }
 ]
