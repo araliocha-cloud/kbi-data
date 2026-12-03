@@ -1,5 +1,17 @@
 [
   {
+    "id": "31bf611fd1a2",
+    "source": "Villa María VIVO",
+    "title": "30 asadores, un costillar y un vacío: llega el Encuentro de asadores",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPak5NSjBlcFlLUnJZVV9oTHg5RXFWLUJfeHVUY3dkRjVJd2pQQXpBRS1FVEtVX29xLWp3dlZ6ZzRHUlFpU05LQS1ldTFrWHpISUFaU2VlMGJwSGhfZld3RXozR0laVy1GU1puLWxBM1dVaGpwYmdvTWhyQWZOX2JnS1Z4N1k?oc=5",
+    "query": "Asado Mundial",
+    "published_at": "2026-12-03T14:21:18+00:00",
+    "time": "14:21",
+    "date": "2026-12-03",
+    "title_ko": "30명의 바비큐 전문가, 립 1개, 바키오(소 엉덩이살) 1개: 바비큐 전문가 모임이 다가옵니다",
+    "ko_by": "fallback"
+  },
+  {
     "id": "9f45745a3d0b",
     "source": "The Lufkin Daily News",
     "title": "Rib samples are judged at the Jack Daniel's World Championship Invitational Barbecue.",
@@ -46,6 +58,18 @@
     "date": "2026-12-03",
     "title_ko": "잭 다니엘스 세계 챔피언십 인비테이셔널 바비큐 심사 기다리는 닭고기 요리",
     "ko_by": "gemini"
+  },
+  {
+    "id": "d893341cc98b",
+    "source": "The Lufkin Daily News",
+    "title": "SmellaQue, of Canada, wins the 37th Annual Jack Daniel’s World Championship Invitational Barbecue.",
+    "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNT2xHUUxlREFKS0pPZ0o3TlFwVWdJRlBfbXByR0Q2TWtZaktNSDhlWG5lbFBQbmY5R2FwdVo4NUdTbUUzMU1GUlJ2WXdtQWRYRUtBR2RRa1dZU1Z4bHU5czNrRE82WFAxaTgzSHNqQWdZYmdqRzQ4RDhUdzQ1UEItaWhDVGhVbkk5UzVUblE2NHFTYXFrYWZydGhFeDY4SEgyUlU0eFNqZnRGbE9jTUZTS2VFbGY0ZlVmcEE5UllCdEdkd3BiX250Y25iamIzaVJoSUt5c01VMWZRdUMwZXVpcGdVNVNoMzVGaG80RHVWdUJveFdoMUROQXI3WmNYZnlBRGluZDA5dHZGM3dCX3cxeDc2a0dWVFBfNnNFVXFn?oc=5",
+    "query": "Jack Daniel's Invitational",
+    "published_at": "2026-12-03T09:24:29+00:00",
+    "time": "09:24",
+    "date": "2026-12-03",
+    "title_ko": "캐나다의 SmellaQue가 제37회 잭 다니엘스 월드 챔피언십 인비테이셔널 바비큐 대회에서 우승했습니다.",
+    "ko_by": "fallback"
   },
   {
     "id": "6f7b07600178",
@@ -213,30 +237,6 @@
     "time": "15:42",
     "date": "2026-11-29",
     "title_ko": "아사도 월드컵과 국제 히네테아다 대회, 칠레 파타고니아 축산 행사 장식",
-    "ko_by": "gemini"
-  },
-  {
-    "id": "4703a6cb1e32",
-    "source": "Eat This Not That",
-    "title": "5 Restaurant Chains With the Best BBQ Ribs, According to Pitmasters",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE01RVJhUHFwLXFLR0hIVWw5dmpEVTBBSTlsQ0JnSXBpanFVd3YtZGdIeFBQME9wV1ktci1GX2dHdGFpNXB5NEdUMmhidEwxZzE1WEZkcDNyM244SENURFpmOFB3NkJxRlk3dmhJa3BaNU1JaGlpNEE?oc=5",
-    "query": "Memphis in May",
-    "published_at": "2026-11-29T13:16:54+00:00",
-    "time": "13:16",
-    "date": "2026-11-29",
-    "title_ko": "피트마스터가 꼽은 최고의 바비큐 립 체인 5곳",
-    "ko_by": "gemini"
-  },
-  {
-    "id": "8f10c5725fd6",
-    "source": "Wake Up Singapore",
-    "title": "Hanoi Firebeat World Festival 2026 Brings 100 Chefs Together For Three Days Of International BBQ Competition",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5VME9aaEkxNXliNVU0NEdTZE15SFJHU3BQTENWQjBSaHkySU1GbVhuRHlxZDBaYXREWERDMEU1WHg0UTRJMjhLTDU2TVlnMGFSOVdpaTh0SEVRV2ZWM3BibzFCZw?oc=5",
-    "query": "Barbecue Malaysia",
-    "published_at": "2026-11-29T04:30:18+00:00",
-    "time": "04:30",
-    "date": "2026-11-29",
-    "title_ko": "2026 하노이 파이어비트 월드 페스티벌, 3일간 100명셰프 모여 국제 바비큐 대회 개최",
     "ko_by": "gemini"
   }
 ]
