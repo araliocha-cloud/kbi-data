@@ -1,5 +1,41 @@
 [
   {
+    "id": "9f45745a3d0b",
+    "source": "The Lufkin Daily News",
+    "title": "Rib samples are judged at the Jack Daniel's World Championship Invitational Barbecue.",
+    "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNWU9HSUpLeXNqVkd1STFXYjhOWXJRUUpTYkhuR1VGRk9QMHFWM1lydGRKb0dQLVAyelNrRWpEcXU3RHQ5LUlQd0RITXFuMG1wU2FIWGpWNHNCODNKSTA5SllaOWtUdno2V0hfb2k5V2Z6OEJQWUlPMkZmLUdFVnhaMzhUaDh2SEhzU1lBMXphRlJScE1lbG5XZW1pTWpYRlhSSVRMNFFjTWQ0Smh1UG5VRzVlZWM4VXVnQmdpaHpzeVRnWjRzRTRmTTc1aDNXVlJrYllBcGlTQllUdTJZa0d2NTNaTEh6UmFxMDNBNHVFVS0xTG5WaHZxMWc3RG5ZcVJvaW94MlVFWUljdTYwVWc?oc=5",
+    "query": "Jack Daniel's Invitational",
+    "published_at": "2026-12-03T09:24:29+00:00",
+    "time": "09:24",
+    "date": "2026-12-03",
+    "title_ko": "잭 다니엘스 세계 챔피언십 인비테이셔널 바비큐에서 립 샘플 심사 진행",
+    "ko_by": "gemini"
+  },
+  {
+    "id": "a60702799780",
+    "source": "The Lufkin Daily News",
+    "title": "The Grand Champion trophy awaits the winner at the Jack Daniel's World Championship Invitational Barbecue.",
+    "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOakg0ZjJVc3B3bDl3aUxFODVUQ2VVLUlqZ0V2bWI2TmZFTjl2bGNwWmQ4YkZCaFBPXzQ4RnJHZ1FJb2FhZDhleXdsblR3NzFCblF6MHFSQ2lXV3dHQmxVVi0zeGx2a2dWOHdzZERFdmZ1QVl3NF9BRGFZaEp3U3BKc3g3YW1heGdDbWt2ZFJoTlp4OE00ZnB4eEZPN2xvTkdNT0dFc1FtQTRYZzJ3NE83dTJ3bXdqdGxfN0pZckJFbVBxbFA5OFA1UkZzM3VEWndoUG5PZEZyOV9BU1FBRnVtd2l1dEVZeXA0dGJ3RFRhRzg5dGJiWHJNbDBkOC1kdTAxNTJRUEdvR1JaX1ppRlNkd2dDMHc4Y3RMcF9Sb3F0LVlZU1FCNGNfSnpB?oc=5",
+    "query": "Jack Daniel's Invitational",
+    "published_at": "2026-12-03T09:24:29+00:00",
+    "time": "09:24",
+    "date": "2026-12-03",
+    "title_ko": "잭 다니엘스 세계 챔피언십 인비테이셔널 바비큐의 그랜드 챔피언 트로피",
+    "ko_by": "gemini"
+  },
+  {
+    "id": "76d8b99c9a95",
+    "source": "The Lufkin Daily News",
+    "title": "Brisket is submitted for judging at the Jack Daniel's World Championship Invitational Barbecue.",
+    "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNS2JTa01tcnN2M3JmZjYyOUYyb3V3M3BubkMzYlFLTGd0ZUZMNHRlY1djV1o4NkpoeVI0ZlNoamJJUmg0NFY5YVpJUWFxMVc0eFRON3Q2MzNmSzB5X3NLeWFjWnktbnUxZjVOWG1ORVFXaW1wX0g5NjRwVXMxM3lrTHlJaGY4QVlpODlSTl9uUnAzM0tLQWM1V0NSM0ZVUlJibnRtQW50SWxobzBQdm5uVFFQM3NlT1JJdlJiNWdTY1pXcEdRTmt3MTRSSC1IOXZ2Q2pYZ0dPVzlYbDY5ejVJLVFmZmsxeGJrM01WanU0S0dQQkR1QW5ldFVKVnZXOW9aUk4xaXBlbFk5dTNxVW5ITGxFRG9OOUJnX0Fv?oc=5",
+    "query": "BBQ World Championship",
+    "published_at": "2026-12-03T09:24:29+00:00",
+    "time": "09:24",
+    "date": "2026-12-03",
+    "title_ko": "잭 다니엘스 세계 챔피언십 인비테이셔널 바비큐에 출품된 브리스킷 심사",
+    "ko_by": "gemini"
+  },
+  {
     "id": "6f7b07600178",
     "source": "USA Today",
     "title": "I went to Iowa to become a barbecue judge. What I learned instead",
@@ -201,42 +237,6 @@
     "time": "17:28",
     "date": "2026-11-27",
     "title_ko": "아레나 슈하스케이루, 마링가 페스티벌 페 베르멜류에서 브라부라 파크의 미식과 소장품 선보여",
-    "ko_by": "gemini"
-  },
-  {
-    "id": "3e75aa19860f",
-    "source": "Identidad Correntina",
-    "title": "PRESENTACIÓN LEY FIESTA PROVINCIAL DEL ASADO CRIOLLO Y CONCURSO DE ASADORES DE GOYA",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSkRlMExDbW5FeU9PVk5XRGR1Vno4MjdPbnFIYzdkZ3E3aTk4bU1lWHZuSElUVHFIUGtFNlQyZUI5ZHdLMVR0TVFIYlAtNWs0R1FEaHJPZkJHdU5UQjA1a0hkS2pqd3JNclF2NkJ6MGFVWlRObUh1TkhBeGFkNHcxcGozNW1MUURXYTNIYXhnSHlMeElnYU5ZT0UtM0sxYjk4S2ZiT1lsb3BFZmx5OFBhMUhoSVVGMXpRWjBQbXR5YmFDZkdNNFdfM1k2Snd2MVZOVEVqekg3TQ?oc=5",
-    "query": "Asado Chile",
-    "published_at": "2026-11-27T22:16:32+00:00",
-    "time": "22:16",
-    "date": "2026-11-27",
-    "title_ko": "고야 크리올로 아사도 주 축제 및 아사도르 대회 법안 발표",
-    "ko_by": "gemini"
-  },
-  {
-    "id": "91528f5c757e",
-    "source": "Pinga Fogo Notícias",
-    "title": "Arena Churrasco estreia no 1º Festival Pé Vermelho com dez...",
-    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQeDh5Z2NGbXJEWXFubDdxUW13ODM4dXZldVJ5ZGhUQ1dEUG5UM0UyVXdmbXVWSjBsZlpTOTRzR25BWklGa1ZySFdyX0JhbVBLX2dJXzd6eng1VWpJdEhjRk43UkxtLVlHTHAwbHFOSDl1T0lzRnI0S3ZuLTJWT01DYl83eDB2QTVFVVd5LW5HdlNrenRtWkpFNzFMcTAxN3NIR1dqX2ZSdWFZcDVQSFJvalRodEUxUHgwZ0IzaVJtTklVOEZWcEpORnhXbHlFbzNxOGxCUGJZeGtnYXR0M0Jwd2lSeUxwWnhNUUdYSw?oc=5",
-    "query": "Churrasco Brasil",
-    "published_at": "2026-11-27T15:07:00+00:00",
-    "time": "15:07",
-    "date": "2026-11-27",
-    "title_ko": "제1회 페 베르멜류 축제서 '아레나 슈하스코' 첫선... 10개...",
-    "ko_by": "gemini"
-  },
-  {
-    "id": "6a4ed2680284",
-    "source": "LU22 Radio Tandil",
-    "title": "Fuego, asado y tradición: así será el Concurso de Asadores de la Kermese Rural",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbnVFUVI5cVBtaHE1Rk1yVi10Y1NMNzlzX0N4Tm9JT0RnUVVjTnlzTEdUdUFUVUZqZnA5V3ZCSjN5Zi1BQXlrMFVSV2NKVGp2TzBVVTZzbEhoOVJsZW9tbnI1QjB0ampyZFhEMEFST1BoMTNheXBmdXV0UU9kTUMzSGVwb08yT1d3a3pyRkxLNVh5LXFld1Nta3NZendNRHpHVWF5dnl6WkVURldDTDVBb1dn?oc=5",
-    "query": "Asado Argentina",
-    "published_at": "2026-11-27T10:11:00+00:00",
-    "time": "10:11",
-    "date": "2026-11-27",
-    "title_ko": "불, 아사도, 전통… 케르메스 루랄 아사도르 대회 이렇게 열린다",
     "ko_by": "gemini"
   }
 ]
