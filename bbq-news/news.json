@@ -36,6 +36,18 @@
     "ko_by": "gemini"
   },
   {
+    "id": "a290be2b8028",
+    "source": "The Lufkin Daily News",
+    "title": "Chicken samples await judging at the Jack Daniel's World Championship Invitational Barbecue.",
+    "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNa3VEdmhDbHRvOHEyeWRnSmZ6b0ZGdTVEMXdON2ZMTmRTVW9PUkxtQW8xUnkxdC02Y1FFYlA1ZW9WcEV3dGQ3a1JzczZmMU9vSDJIQXM2VXpWN2o1dGRyVWpxa1lpOTNWSHRzSkQ3UjlLYjdxSENnN3ZkVGxXZDlCbDBvLU56cGhkV1otMHd5XzctX0Vwbm0xTjMyQmlTZVU3b0tUSWFzdDlNZV9KQ2VJTkg2VGRWSFBrbkc2dnVNdmlTOGdRNGtnbEJiSDc1WU95Y3BwbFN2NHR5YklRZzBiTlRONjE1QThCaDBaMWpFUzczY3ZhcTdkVmpVUHp1azZiWDY2VWNYYXAwMXpNRzlhRndYT0VaUGM?oc=5",
+    "query": "Jack Daniel's Invitational",
+    "published_at": "2026-12-03T09:24:29+00:00",
+    "time": "09:24",
+    "date": "2026-12-03",
+    "title_ko": "잭 다니엘스 월드 챔피언십 인비테이셔널 바비큐 대회에서 심사를 기다리는 치킨 샘플.",
+    "ko_by": "fallback"
+  },
+  {
     "id": "6f7b07600178",
     "source": "USA Today",
     "title": "I went to Iowa to become a barbecue judge. What I learned instead",
@@ -46,6 +58,18 @@
     "date": "2026-12-03",
     "title_ko": "바비큐 심사위원이 되기 위해 아이오와에 갔고, 그곳에서 배운 것들",
     "ko_by": "gemini"
+  },
+  {
+    "id": "4cbdd496b4c8",
+    "source": "USA Today",
+    "title": "Our food writer became a certified BBQ judge. Here's what she learned",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZFdvSDF1aWFiRmRqWnJxRXJqaEdEUmRlUWQ4Y0VTSXBKS2hnZXUtU1BTY291X19kZURnQ0M4RWdfZXJETEV3YWd3SDhTc1RYMERJNFpuc3FPRXZ3MTBDdW5pWDNhUloyWERHTlAzcU9kUWRBMi1xZ2hYcVNQdThJc3F1dzRjUkVQbG1MbFROZlQ0NXd2V3pLYUNmb2hsc3lfRDl6T1A5alN5dlNYeWNqRTNueGxaZ1lpQ1I4S3RBSWJ3Ul9vSmsyU0JLZWw1dE45SzJRWU9uQlVaUQ?oc=5",
+    "query": "KCBS",
+    "published_at": "2026-12-03T09:24:00+00:00",
+    "time": "09:24",
+    "date": "2026-12-03",
+    "title_ko": "저희 푸드 라이터가 공인 바비큐 심사원이 되었습니다. 그녀가 배운 내용을 소개해 드립니다.",
+    "ko_by": "fallback"
   },
   {
     "id": "046401985b02",
@@ -213,30 +237,6 @@
     "time": "04:30",
     "date": "2026-11-29",
     "title_ko": "2026 하노이 파이어비트 월드 페스티벌, 3일간 100명셰프 모여 국제 바비큐 대회 개최",
-    "ko_by": "gemini"
-  },
-  {
-    "id": "48289920173c",
-    "source": "LU22 Radio Tandil",
-    "title": "Se enciende el fuego: este domingo, 4° Concurso de Asadores en Tandil",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYlpnQ1E0VjREQnVFUUVJUHBiR2daUzFESTVndnFhMjRyQUJkMHF2UFBiVnlzQTN3akJ0TjdRQnhvclQ3WUp2Mk1YTHhTdXNFZnVuZDdIalJzSlk1aVdLclZjZkhlWDNxT3d2dGJDUzg1eTNtTG1CWTJocnIyaXlFYmhaRGJQMUJLa0ZZQnRvODd6bXNYM2xoSTh4SGlXM2E3dWY2TUxTRGNRUW8?oc=5",
-    "query": "Asado Argentina",
-    "published_at": "2026-11-29T03:11:00+00:00",
-    "time": "03:11",
-    "date": "2026-11-29",
-    "title_ko": "불을 지피다: 이번 일요일 탄딜서 제4회 아사도르 대회",
-    "ko_by": "gemini"
-  },
-  {
-    "id": "613721312191",
-    "source": "Orlando Gonzalez",
-    "title": "Arena Churrasco leva gastronomia e acervo do Bravura Park ao Festival Pé Vermelho de Maringá",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTlNDeFdNWXQzNndsN200N3dMRUtOU0gxenUxQ2R1UzJoOFg4TzBBSGYxcDI1UUZtS3NEOTBFVkNZbDItYUZQMF83MU5YbWlIakpqYjlmcEZFQnZTSklYeVFmTmowSnhvWG54anRueFNzNUlSVHRfZjNqUEVXcHF6dG9kM3FoNTB4dGc?oc=5",
-    "query": "Churrasco Brasil",
-    "published_at": "2026-11-27T17:28:00+00:00",
-    "time": "17:28",
-    "date": "2026-11-27",
-    "title_ko": "아레나 슈하스케이루, 마링가 페스티벌 페 베르멜류에서 브라부라 파크의 미식과 소장품 선보여",
     "ko_by": "gemini"
   }
 ]
