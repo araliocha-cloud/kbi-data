@@ -72,6 +72,18 @@
     "ko_by": "gemini"
   },
   {
+    "id": "9753ce9d8ad6",
+    "source": "The Lufkin Daily News",
+    "title": "A parade of boozy desserts awaits judging at the Jack Daniel's World Championship Invitational Barbecue.",
+    "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOaHMwMmtFczFQbmVtM2FlUFktekRTcUtRS0tQaHNzd2ZhaDZOdWtOZDVNM001RmRDY2owX0ZFRE04WVRqdmNKR1dXVnQ1LXRLX2gyNl96c0lWVDBwakdTRHViTC01ZWZIU3pwWENkSVN4b2F6aktiRHdsMVZBZVZrTkdCQkh5SzJvMVo1T1lSczNKbXNmTThaU3hPbUQwYTd3b2xOTnlvZUdyN2NJeGNoRHdFeVpJLXgxWnhzU2VFTm9lVnBqTkl6ZHRyMzlvdzE5T3JHRlBDWjNkaWpoMnVPUFJHTkZlckJpZVFuSjRKUVg0U1d1ZmY1Y0lOSGl1WUE5V240THU2SDM3YnNOaUJuLWoxbmtneE5VNmpqMFo2andvYmxreXpR?oc=5",
+    "query": "Jack Daniel's Invitational",
+    "published_at": "2026-12-03T09:24:29+00:00",
+    "time": "09:24",
+    "date": "2026-12-03",
+    "title_ko": "잭 다니엘스 세계 챔피언십 인비테이셔널 바비큐, 술 들어간 디저트 심사 대기",
+    "ko_by": "gemini"
+  },
+  {
     "id": "6f7b07600178",
     "source": "USA Today",
     "title": "I went to Iowa to become a barbecue judge. What I learned instead",
@@ -225,18 +237,6 @@
     "time": "16:52",
     "date": "2026-11-29",
     "title_ko": "일본 첫 KCBS 공식 바비큐 대회, 세토시서 11월 29일 개최",
-    "ko_by": "gemini"
-  },
-  {
-    "id": "c59d23df7ee9",
-    "source": "Radio Agricultura",
-    "title": "Mundial del Asado y competencia internacional de jineteadas marcan encuentro ganadero en la Patagonia chilena",
-    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPMmpyYl82aVM2Z2hnUzFwaUxaREFSaENNaHRVOGZ0VlpZaGxiRl9YdGgtLUpuejF2djFDdEFpX1FkYS02UEo4bmRHaGJOenJmRnRfTzltNE5rM1ZrYy1XTUlwOUJFZDBSbHhjNm5mZzhHb2s1Rmk0RjNHSWs1cjJSOTYwaUhOU0hxZkNYRENkZW01YVNpNFZDOWl1VkdJQmRhaFFtbVlPZkFqaExnVEcxeVdYNDU0TFdqZnloeEE3ZzZ2WDZkZnpmVnlxcVdUSER2ZUFXcFdUUUlKTDgzZHJnTk5FZTctZi05R0EtakJIY29JWFh6MlZBbzFWdFB6UQ?oc=5",
-    "query": "Asado Argentina",
-    "published_at": "2026-11-29T15:42:09+00:00",
-    "time": "15:42",
-    "date": "2026-11-29",
-    "title_ko": "아사도 월드컵과 국제 히네테아다 대회, 칠레 파타고니아 축산 행사 장식",
     "ko_by": "gemini"
   }
 ]
