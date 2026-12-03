@@ -234,3 +234,6 @@ html body .sub-menu .plain_name::after, .kb-submenu .plain_name::after{font-fami
 /* 2026-12-03 green : classic upright type, lining numerals */
 body.doz_sys{font-variant-numeric:lining-nums}
 html body.doz_sys .kbp.kbp em, .kb-intro .kb-t em{font-style:normal!important}
+/* 2026-12-03 green : Libre Caslon runs wider than Cormorant, so the dateline is set smaller to clear the search box */
+#kb-dateline .kb-dl-in{font-size:14.5px!important;font-weight:400!important;letter-spacing:.02em!important;gap:11px!important}
+#kb-dateline .kb-dl-dangi{font-size:12.5px!important}
