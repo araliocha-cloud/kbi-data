@@ -134,3 +134,26 @@
  if(document.readyState!=='loading')setTimeout(run,0); else document.addEventListener('DOMContentLoaded',function(){setTimeout(run,0)});
  window.addEventListener('load',function(){setTimeout(run,300)});
 })();
+
+/* 2026-12-03 Bottle Green : recolor hard-coded page widget colors (inline styles and widget <style> blocks) to the green palette. Stored content is not changed. */
+(function(){
+ var H={"#0d0b0a": "#1a2621", "#15110f": "#1f2d27", "#141110": "#1c2823", "#0e0c0b": "#18231e", "#17120f": "#1d2a24", "#1a1512": "#203029", "#120d0b": "#1a2621", "#2a2118": "#2a3b33", "#2b1f14": "#2b3c33", "#3a2a1a": "#34473e", "#ece3d3": "#f0ebdf", "#ece7df": "#f0ebdf", "#d9cfbf": "#e0ddd1", "#d9d0c4": "#dcdbcf", "#d6ccbb": "#dad8cb", "#b8ae9e": "#c2c4b6", "#a99e8c": "#adb3a3", "#a99e90": "#adb3a3", "#9a8f81": "#9ca896", "#8f8576": "#929d8d", "#857a6d": "#889483", "#7d7266": "#7f8b7d", "#6e655a": "#717d70", "#6f665c": "#717d70", "#b9a27a": "#c9b483", "#d9c49a": "#dcc89c", "#a67246": "#c8924f", "#d48a4e": "#d9a35f", "#e07a4e": "#d9a35f", "#c08455": "#c8924f", "#171a16": "#1d2a24", "#1b1e19": "#23332c", "#0d0f0e": "#18231e", "#151814": "#1f2d27", "#20241f": "#26372f", "#1a1d19": "#21302a"}, R=[["236,227,211", "240,235,223"], ["236,231,223", "240,235,223"], ["224,122,78", "217,163,95"], ["185,162,122", "201,180,131"], ["13,11,10", "26,38,33"], ["21,17,15", "31,45,39"], ["23,18,15", "29,42,36"], ["166,114,70", "200,146,79"]];
+ var hk=Object.keys(H).sort(function(a,b){return b.length-a.length});
+ var re=new RegExp(hk.join('|'),'gi');
+ function fx(s){
+  if(!s)return s;
+  var o=s.replace(re,function(m){return H[m.toLowerCase()]||m});
+  for(var i=0;i<R.length;i++){var a=R[i][0].split(',');o=o.replace(new RegExp('(rgba?\\(\\s*)'+a.join('\\s*,\\s*')+'(\\s*[,)])','g'),'$1'+R[i][1]+'$2')}
+  o=o.replace(/'Nanum Myeongjo'|"Nanum Myeongjo"|Nanum Myeongjo/g,"'Noto Serif KR'").replace(/'Cormorant Garamond'|"Cormorant Garamond"/g,"'Libre Caslon Text'");
+  return o}
+ function run(root){
+  root=root||document.getElementById('doz_body')||document.body; if(!root)return;
+  var els=root.querySelectorAll('[style]');
+  for(var i=0;i<els.length;i++){var s=els[i].getAttribute('style'),n=fx(s);if(n!==s)els[i].setAttribute('style',n)}
+  var st=root.querySelectorAll('style');
+  for(var j=0;j<st.length;j++){var t=st[j].textContent,u=fx(t);if(u!==t)st[j].textContent=u}
+ }
+ if(document.readyState!=='loading')run(); else document.addEventListener('DOMContentLoaded',function(){run()});
+ window.addEventListener('load',function(){run()});
+ setTimeout(function(){run()},2500);
+})();
