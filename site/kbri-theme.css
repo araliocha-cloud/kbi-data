@@ -242,3 +242,5 @@ html body.doz_sys .kbp.kbp em, .kb-intro .kb-t em{font-style:normal!important}
 .kb-intro .kb-t, .kb-intro .kb-t *{font-size:clamp(28px,2.6vw,40px)!important}
 @media (max-width:767px){.board_view .board-title .view_tit{font-size:18px!important}.kb-intro .kb-t, .kb-intro .kb-t *{font-size:26px!important}}
 .kb-fit1{white-space:nowrap!important;overflow:hidden;text-overflow:clip}
+/* 2026-12-04 titles set in regular weight, not bold */
+.board_view .board-title .view_tit{font-weight:500!important}
