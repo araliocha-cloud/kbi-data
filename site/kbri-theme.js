@@ -158,7 +158,7 @@
  setTimeout(function(){run()},2500);
 })();
 
-/* 2026-12-04 one-line titles : post titles and page intro titles shrink until they fit on one line (desktop floor 16px, phone floor 13px); below the floor they wrap as before. */
+/* 2026-12-04 one-line titles : post titles and page intro titles shrink until they fit on one line (desktop floor 16px, phone floor 15px); a title too long even at the floor keeps its normal size and wraps. */
 (function(){
  var SEL='.board_view .board-title .view_tit, .kb-intro .kb-t';
  function fit(){
@@ -168,9 +168,9 @@
    var kids=el.querySelectorAll('*'); for(var k=0;k<kids.length;k++)kids[k].style.removeProperty('font-size');
    var cw=el.clientWidth; if(!cw)continue;
    el.classList.add('kb-fit1');
-   var fs=parseFloat(getComputedStyle(el).fontSize), floor=window.innerWidth<768?13:16, n=0;
+   var fs=parseFloat(getComputedStyle(el).fontSize), floor=window.innerWidth<768?15:16, n=0;
    while(el.scrollWidth>cw+1&&fs>floor&&n<60){fs=Math.max(floor,fs-0.5);el.style.setProperty('font-size',fs+'px','important');for(var k2=0;k2<kids.length;k2++)kids[k2].style.setProperty('font-size',fs+'px','important');n++}
-   if(el.scrollWidth>cw+1){el.classList.remove('kb-fit1')}
+   if(el.scrollWidth>cw+1){el.classList.remove('kb-fit1');el.style.removeProperty('font-size');for(var k3=0;k3<kids.length;k3++)kids[k3].style.removeProperty('font-size')}
   }
  }
  var t; function later(){clearTimeout(t);t=setTimeout(fit,120)}
