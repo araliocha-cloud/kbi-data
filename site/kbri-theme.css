@@ -268,3 +268,5 @@ html body.doz_sys .kbp.kbp em, .kb-intro .kb-t em{font-style:normal!important}
 #kbx .divider{margin-top:22px!important}
 body.post_view #kbx, body.post_view .kb-cat-row{display:none!important}
 @media (max-width:640px){#kbx{padding:24px 18px 20px!important}#kbx .sub-en{font-size:14px!important}}
+/* 2026-12-04 page headings outside the home widget : regular weight */
+#doz_body h1:not(#kbh h1){font-weight:500!important}

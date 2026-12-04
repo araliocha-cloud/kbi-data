@@ -177,7 +177,7 @@
  if(document.readyState!=='loading')fit(); else document.addEventListener('DOMContentLoaded',fit);
  window.addEventListener('load',fit); window.addEventListener('resize',later);
  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);
- setTimeout(fit,1500);
+ setTimeout(fit,1500); setTimeout(fit,3500); setTimeout(fit,7000);
 })();
 
 /* 2026-12-04 category intros : KBRI and Research pages share the #kbx intro form. Pages without one get it here; existing ones gain the English line. Shown on list pages only. */
