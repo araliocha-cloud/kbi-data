@@ -169,6 +169,7 @@
    var cw=el.clientWidth; if(!cw)continue;
    el.classList.add('kb-fit1');
    var fs=parseFloat(getComputedStyle(el).fontSize), floor=window.innerWidth<768?15:16, n=0;
+   if(el.scrollWidth>cw+1){fs=Math.max(floor,Math.floor(fs*cw/el.scrollWidth*2)/2);el.style.setProperty('font-size',fs+'px','important');for(var k1=0;k1<kids.length;k1++)kids[k1].style.setProperty('font-size',fs+'px','important')}
    while(el.scrollWidth>cw+1&&fs>floor&&n<60){fs=Math.max(floor,fs-0.5);el.style.setProperty('font-size',fs+'px','important');for(var k2=0;k2<kids.length;k2++)kids[k2].style.setProperty('font-size',fs+'px','important');n++}
    if(el.scrollWidth>cw+1){el.classList.remove('kb-fit1');el.style.removeProperty('font-size');for(var k3=0;k3<kids.length;k3++)kids[k3].style.removeProperty('font-size')}
   }
