@@ -157,3 +157,25 @@
  window.addEventListener('load',function(){run()});
  setTimeout(function(){run()},2500);
 })();
+
+/* 2026-12-04 one-line titles : post titles and page intro titles shrink until they fit on one line (desktop floor 16px, phone floor 13px); below the floor they wrap as before. */
+(function(){
+ var SEL='.board_view .board-title .view_tit, .kb-intro .kb-t';
+ function fit(){
+  var els=document.querySelectorAll(SEL);
+  for(var i=0;i<els.length;i++){
+   var el=els[i]; el.classList.remove('kb-fit1'); el.style.removeProperty('font-size');
+   var kids=el.querySelectorAll('*'); for(var k=0;k<kids.length;k++)kids[k].style.removeProperty('font-size');
+   var cw=el.clientWidth; if(!cw)continue;
+   el.classList.add('kb-fit1');
+   var fs=parseFloat(getComputedStyle(el).fontSize), floor=window.innerWidth<768?13:16, n=0;
+   while(el.scrollWidth>cw+1&&fs>floor&&n<60){fs=Math.max(floor,fs-0.5);el.style.setProperty('font-size',fs+'px','important');for(var k2=0;k2<kids.length;k2++)kids[k2].style.setProperty('font-size',fs+'px','important');n++}
+   if(el.scrollWidth>cw+1){el.classList.remove('kb-fit1')}
+  }
+ }
+ var t; function later(){clearTimeout(t);t=setTimeout(fit,120)}
+ if(document.readyState!=='loading')fit(); else document.addEventListener('DOMContentLoaded',fit);
+ window.addEventListener('load',fit); window.addEventListener('resize',later);
+ if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);
+ setTimeout(fit,1500);
+})();

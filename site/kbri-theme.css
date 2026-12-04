@@ -237,3 +237,8 @@ html body.doz_sys .kbp.kbp em, .kb-intro .kb-t em{font-style:normal!important}
 /* 2026-12-03 green : Libre Caslon runs wider than Cormorant, so the dateline is set smaller to clear the search box */
 #kb-dateline .kb-dl-in{font-size:14.5px!important;font-weight:400!important;letter-spacing:.02em!important;gap:11px!important}
 #kb-dateline .kb-dl-dangi{font-size:12.5px!important}
+/* 2026-12-04 titles on one line : smaller post titles, wider measure; kbri-theme.js shrinks any title that still overflows */
+.board_view .board-title .view_tit{font-size:clamp(20px,1.75vw,28px)!important;line-height:1.4!important;max-width:1040px!important}
+.kb-intro .kb-t, .kb-intro .kb-t *{font-size:clamp(28px,2.6vw,40px)!important}
+@media (max-width:767px){.board_view .board-title .view_tit{font-size:18px!important}.kb-intro .kb-t, .kb-intro .kb-t *{font-size:26px!important}}
+.kb-fit1{white-space:nowrap!important;overflow:hidden;text-overflow:clip}
