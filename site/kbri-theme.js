@@ -210,3 +210,37 @@
  window.addEventListener('load',function(){top();setTimeout(top,200);setTimeout(top,600);setTimeout(top,1200)});
  setTimeout(top,300);
 })();
+
+/* 2026-12-04 home : The Distribution Times stack and issue list follow the board automatically. The newest four posts of /TheDistributiontimes replace the static ones as soon as the page loads; the static markup stays as a fallback. */
+(function(){
+ function pad(n){return (n<10?'0':'')+n}
+ function run(){
+  var box=document.querySelector('#kbh .kbh-dt'); if(!box)return;
+  fetch('/TheDistributiontimes',{credentials:'same-origin'}).then(function(r){return r.text()}).then(function(t){
+   var d=new DOMParser().parseFromString(t,'text/html'), seen={}, items=[];
+   [].forEach.call(d.querySelectorAll('a[href*="bmode=view"]'),function(a){
+    var m=(a.getAttribute('href')||'').match(/idx=(\d+)/); if(!m||seen[m[1]])return; seen[m[1]]=1;
+    var card=a.closest('._card, .card, li, tr')||a;
+    var tw=card.querySelector('.card-thumbnail-wrap, [style*="background-image"]'), img='';
+    if(tw){var bm=(tw.getAttribute('style')||'').match(/url\((?:&quot;|["'])?([^"')&]+)/); if(bm)img=bm[1]}
+    if(!img){var im=card.querySelector('img'); if(im)img=im.getAttribute('src')||im.getAttribute('data-src')||''}
+    var title=((card.querySelector('.title')||a).textContent||'').replace(/\s+/g,' ');
+    var nm=title.match(/통권\s*제\s*(\d+)\s*호/); var num=nm?+nm[1]:null;
+    var dt='', lk=card.querySelector('[id^="like_btn_p"]'); if(lk){var dm=lk.id.match(/p(\d{4})(\d{2})(\d{2})/); if(dm)dt=dm[1]+'.'+dm[2]+'.'+dm[3]}
+    items.push({idx:+m[1],img:img,num:num,date:dt});
+   });
+   items=items.filter(function(x){return x.img&&x.num}).sort(function(a,b){return b.idx-a.idx}).slice(0,4);
+   if(items.length<1)return;
+   var pile=box.querySelector('.kbh-pile'), imgs=pile?pile.querySelectorAll('img'):[];
+   if(imgs.length===4){
+    var order=[items[3]||items[items.length-1],items[2]||items[items.length-1],items[1]||items[0],items[0]];
+    for(var i=0;i<4;i++){imgs[i].src=order[i].img}
+    imgs[3].alt='The Distribution Times 분배경제신보 통권 제'+items[0].num+'호 1면';
+    var cap=box.querySelector('.kbh-stackcap'); if(cap){var s=cap.querySelectorAll('span'); if(s[0])s[0].innerHTML='최신호&#160;&#160;통권 제'+items[0].num+'호'; if(s[1])s[1].textContent=items[0].date}
+   }
+   var ol=box.querySelector('ol.kbh-issues');
+   if(ol){ol.innerHTML=items.map(function(x){return '<li><a href="/TheDistributiontimes/?bmode=view&amp;idx='+x.idx+'&amp;t=board"><img src="'+x.img+'" alt="통권 제'+x.num+'호" loading="lazy"><span class="kbh-ino">통권 제'+x.num+'호</span><span class="kbh-tiny">'+x.date+'</span></a></li>'}).join('')}
+  }).catch(function(){});
+ }
+ if(document.readyState!=='loading')run(); else document.addEventListener('DOMContentLoaded',run);
+})();
