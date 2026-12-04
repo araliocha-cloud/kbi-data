@@ -204,6 +204,18 @@
     "ko_by": "gemini"
   },
   {
+    "id": "2194d47418f0",
+    "source": "KXXV",
+    "title": "Temple High School's Pitmasters barbecue team fires up for Texas state championship after regional wins",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVU5GZU1KLTAzSGxJWGgzdWp1VDV2WnFyaHFJaUVCNU9rRlF5NDZBYnpqRk9KaGJfYjRGVnlJSkFORWhJZ3hGbUEyRHBfN1M4Qml5UGVCaGRVcFltaUVyTmVSQnNpbzBEczNLUVJCd0paSWlGd1FOd1lMMG0xeHlIbE8wMlZ5MjZ3Q0JicmdmR21qcVdiR0dTZ2gtM3dTSVdDaUFzNkRpODlIdDdCNVVWek4zeGhUeXUyNjIzLW5kdU5GSzdsNzlxSkdNRFNmRWV4NUYyUEZ3?oc=5",
+    "query": "NBBQA",
+    "published_at": "2026-12-01T14:32:12+00:00",
+    "time": "14:32",
+    "date": "2026-12-01",
+    "title_ko": "템플 고등학교의 바비큐 팀 '핏마스터스'가 지역 우승에 이어 텍사스 주 챔피언십을 앞두고 열기를 더하고 있습니다.",
+    "ko_by": "fallback"
+  },
+  {
     "id": "59b92c99607c",
     "source": "Diario la Ventana",
     "title": "Los mejores asadores del concurso de San Martín revelaron sus secretos",
@@ -226,17 +238,5 @@
     "date": "2026-12-01",
     "title_ko": "지역경제 활력 불어넣은 '홍성바비큐축제'",
     "ko_by": "original"
-  },
-  {
-    "id": "4ab4bfc3f74a",
-    "source": "Wisevoter",
-    "title": "Temple High Pitmasters Advance to State Barbecue Finals",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYmQybGRPYkp3dGN1aEViQ1doN182blI1ZEtwR3JhYkVqcUdzWHpOY0ZLWXlTZ0tDaXZqX3oyWklFd2xFdURJclltZTFodFlFRUJKQkt2TlFoNm4tbzdkemIyQ25zOEdNYkdCU3RiSzBVa3paMWZNM19lWlJ6aTY1VFZzaVlIX0ZnbXVDa0NuVEVReFNrTUh1VzFQcWpqbVZodE5xdDZBNkZ0OWlRd1gtQg?oc=5",
-    "query": "BBQ World Championship",
-    "published_at": "2026-12-01T02:13:42+00:00",
-    "time": "02:13",
-    "date": "2026-12-01",
-    "title_ko": "템플고 피트마스터, 주 바비큐 결선 진출",
-    "ko_by": "gemini"
   }
 ]
