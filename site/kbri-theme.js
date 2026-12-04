@@ -160,7 +160,7 @@
 
 /* 2026-12-04 one-line titles : post titles and page intro titles shrink until they fit on one line (desktop floor 16px, phone floor 15px); a title too long even at the floor keeps its normal size and wraps. */
 (function(){
- var SEL='.board_view .board-title .view_tit, .kb-intro .kb-t';
+ var SEL='.board_view .board-title .view_tit, .kb-intro .kb-t, #kbx h1';
  function fit(){
   var els=document.querySelectorAll(SEL);
   for(var i=0;i<els.length;i++){
@@ -178,4 +178,34 @@
  window.addEventListener('load',fit); window.addEventListener('resize',later);
  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);
  setTimeout(fit,1500);
+})();
+
+/* 2026-12-04 category intros : KBRI and Research pages share the #kbx intro form. Pages without one get it here; existing ones gain the English line. Shown on list pages only. */
+(function(){
+ var C={"/KBRI": {"cap": "KBRI, Korea Barbecue Research &amp; Institute", "h1": "About <em>KBRI</em>", "en": "Korea Barbecue Research &amp; Institute, since 2000.", "ko": "한국바비큐연구원", "p": ["한국바비큐연구원은 인류바비큐문명사를 바탕으로 바비큐 인문학을 연구하는 기관입니다.", "2000년부터 불과 화식, 분배와 공동체의 기원을 탐구해 왔습니다. 그 연구 위에서 스포츠바비큐(Sports Barbecue)와 프로바비큐어(Pro Barbecuer)의 정체성을 세우고, AI 이후 놀이로 돌아가는 인간의 사회를 준비합니다.", "이곳에는 연구원의 공식 소식과 연구보고서, 학술논문을 차례로 기록합니다."]}, "/shaka": {"cap": "KBRI, Founder &amp; President", "h1": "The <em>Founder</em>", "en": "Shaka Chaa, barbecue humanist.", "ko": "설립자 차영기", "p": ["차영기(Shaka Chaa)는 바비큐 인문학자이며 한국바비큐연구원의 설립자 겸 원장입니다.", "바비큐를 인류 최초의 화식에서 시작된 문명사로 읽고, 스포츠바비큐(Sports Barbecue)와 프로바비큐어(Pro Barbecuer)의 체계와 용어를 처음으로 정립했습니다. 바비큐 프로모터이자 퍼포머로 현장에 서며, 연구와 저술을 함께 이어 갑니다.", "이곳에서는 설립자의 이력과 저술, 연구와 활동을 소개합니다."]}, "/history": {"cap": "Research, KBRI Discipline", "h1": "Barbecue <em>History</em>", "en": "Two million years of fire, from Homo erectus to the modern pit.", "ko": "바비큐 역사", "p": ["바비큐 역사는 인류가 불로 고기를 익히기 시작한 때부터 오늘에 이르는 화식의 연대기를 다룹니다.", "호모 에렉투스(Homo erectus)의 첫 불에서 고대의 제의와 왕실의 연회를 거쳐, 대륙마다 다르게 자라난 조리 전통과 현대의 바비큐 대회까지, 바비큐가 지나온 길을 문헌과 유물로 추적합니다.", "이곳에서는 바비큐의 기원과 변천에 관한 연구와 자료를 기록하고 공유합니다."]}, "/science": {"cap": "Research, KBRI Discipline", "h1": "Barbecue <em>Science</em>", "en": "Heat, smoke and meat, read through physics and chemistry.", "ko": "바비큐 과학", "p": ["바비큐 과학은 불과 열, 연기와 고기 사이에서 일어나는 일을 과학의 언어로 설명합니다.", "열전달과 수분의 증발, 단백질의 변성과 마이야르 반응(Maillard reaction), 스모크링과 훈연 성분에 이르기까지, 맛과 질감이 만들어지는 원리를 실험과 문헌으로 검증합니다.", "이곳에서는 조리과학과 식품과학에 관한 연구와 자료를 기록하고 공유합니다."]}, "/technique": {"cap": "Research, KBRI Discipline", "h1": "Barbecue <em>Technique</em>", "en": "The craft of fire, from the first coal to the final slice.", "ko": "바비큐 기술", "p": ["바비큐 기술은 불을 다루고 고기를 익히는 손의 지식을 연구합니다.", "불을 피우고 다스리는 법, 온도와 시간의 운용, 손질과 염지, 휴지와 커팅까지, 현장에서 쌓인 기술을 체계로 묶어 프로바비큐어(Pro Barbecuer)의 기본기로 정리합니다.", "이곳에서는 조리 기술과 실무에 관한 연구와 자료를 기록하고 공유합니다."]}, "/equipment": {"cap": "Research, KBRI Discipline", "h1": "Barbecue <em>Equipment</em>", "en": "Tools of fire, from the stone hearth to the modern smoker.", "ko": "바비큐 장비", "p": ["바비큐 장비는 인간이 불을 다루기 위해 만들어 온 도구의 계보를 연구합니다.", "돌 화덕과 구덩이에서 그릴과 스모커, 연료와 측정 기구에 이르기까지, 장비의 구조와 원리를 분석하고 실제 성능을 검증합니다.", "이곳에서는 조리 도구와 장비에 관한 연구와 자료를 기록하고 공유합니다."]}, "/barbecueterminology": {"cap": "Research, KBRI Discipline", "h1": "Barbecue <em>Terminology</em>", "en": "A shared language for the craft and the study of barbecue.", "ko": "바비큐 용어", "p": ["바비큐 용어는 바비큐를 연구하고 실천하는 데 필요한 말을 정리합니다.", "현장에서 쓰이는 영어 용어와 문헌 속의 옛말, 연구원이 새로 정립한 개념어까지, 뜻과 쓰임을 정확히 밝혀 바비큐를 말하는 공통의 언어를 세웁니다.", "이곳에서는 바비큐 용어와 그 해설을 기록하고 공유합니다."]}}, EN={"/fellows": "The scholars who read humanity before the fire.", "/working-papers": "Research in progress, numbered and published in series."};
+ function esc(s){return s}
+ function run(){
+  var p=location.pathname.replace(/\/+$/,'')||'/';
+  var k=document.getElementById('kbx');
+  if(k){ if(EN[p]&&!k.querySelector('.sub-en')){var h=k.querySelector('h1');if(h){var s=document.createElement('p');s.className='sub-en';s.textContent=EN[p];h.after(s)}} return }
+  var c=C[p]; if(!c||/bmode=view/.test(location.search))return;
+  var anchor=null, sm=document.querySelector('#doz_body [data-widget-type="sub_menu"]');
+  if(sm)anchor=sm.closest('.doz_row');
+  var html='<div class="in"><p class="cap">'+c.cap+'</p><h1>'+c.h1+'</h1><p class="sub-en">'+c.en+'</p><p class="ko">'+c.ko+'</p><div class="lede">'+c.p.map(function(x){return '<p>'+x+'</p>'}).join('')+'</div><div class="divider"></div></div>';
+  var row=document.createElement('div'); row.className='kb-cat-row';
+  var box=document.createElement('div'); box.id='kbx'; box.className='kb-cat'; box.innerHTML=html; row.appendChild(box);
+  if(anchor&&anchor.parentNode){anchor.parentNode.insertBefore(row,anchor.nextSibling)}
+  else{var m=document.querySelector('#doz_body main .inside')||document.querySelector('#doz_body main')||document.getElementById('doz_body'); if(!m)return; m.insertBefore(row,m.firstChild)}
+ }
+ if(document.readyState!=='loading')run(); else document.addEventListener('DOMContentLoaded',run);
+})();
+
+/* 2026-12-04 post pages open at the top : Imweb scrolls a post view down to the board; bring it back to the top unless the reader has already scrolled or a #hash is set. */
+(function(){
+ if(!/bmode=view/.test(location.search)||location.hash)return;
+ var moved=false; ['wheel','touchstart','keydown','mousedown'].forEach(function(e){window.addEventListener(e,function(){moved=true},{passive:true,once:true})});
+ function top(){if(!moved&&window.scrollY>0)window.scrollTo(0,0)}
+ if(document.readyState!=='loading')top(); else document.addEventListener('DOMContentLoaded',top);
+ window.addEventListener('load',function(){top();setTimeout(top,200);setTimeout(top,600);setTimeout(top,1200)});
+ setTimeout(top,300);
 })();

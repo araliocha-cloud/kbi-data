@@ -244,3 +244,16 @@ html body.doz_sys .kbp.kbp em, .kb-intro .kb-t em{font-style:normal!important}
 .kb-fit1{white-space:nowrap!important;overflow:hidden;text-overflow:clip}
 /* 2026-12-04 titles set in regular weight, not bold */
 .board_view .board-title .view_tit{font-weight:500!important}
+/* 2026-12-04 category intros (#kbx) : one shared form for KBRI and Research pages, set much smaller, upright, not bold */
+#kbx{padding:30px 24px 24px!important}
+#kbx .cap{font-size:11px!important;letter-spacing:.28em!important}
+#kbx h1{font-size:clamp(28px,2.3vw,38px)!important;line-height:1.12!important;margin:10px 0 0!important;font-weight:400!important}
+#kbx h1 em, #kbx .sub-en{font-style:normal!important}
+#kbx .sub-en{font-size:15px!important;margin:8px 0 0!important;letter-spacing:.01em!important}
+#kbx .ko{font-size:15px!important;font-weight:500!important;margin:10px 0 0!important;letter-spacing:.04em!important}
+#kbx .lede, #kbx .lede p, #kbx p.lede{font-size:14.5px!important;line-height:1.8!important}
+#kbx .lede{margin-top:14px!important}
+#kbx .lede p{margin:0 0 8px!important}
+#kbx .divider{margin-top:22px!important}
+body.post_view #kbx, body.post_view .kb-cat-row{display:none!important}
+@media (max-width:640px){#kbx{padding:24px 18px 20px!important}#kbx .sub-en{font-size:14px!important}}
