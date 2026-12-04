@@ -162,7 +162,7 @@
 (function(){
  var SEL='.board_view .board-title .view_tit, .kb-intro .kb-t, #kbx h1';
  function fit(){
-  var els=document.querySelectorAll(SEL);
+  var els=[].slice.call(document.querySelectorAll(SEL+', #doz_body h1')).filter(function(e,i,arr){return !e.closest('#kbh')&&arr.indexOf(e)===i});
   for(var i=0;i<els.length;i++){
    var el=els[i]; el.classList.remove('kb-fit1'); el.style.removeProperty('font-size');
    var kids=el.querySelectorAll('*'); for(var k=0;k<kids.length;k++)kids[k].style.removeProperty('font-size');
