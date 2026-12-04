@@ -244,6 +244,17 @@ html body.doz_sys .kbp.kbp em, .kb-intro .kb-t em{font-style:normal!important}
 .kb-fit1{white-space:nowrap!important;overflow:hidden;text-overflow:clip}
 /* 2026-12-04 titles set in regular weight, not bold */
 .board_view .board-title .view_tit{font-weight:500!important}
+/* 2026-12-04 #kbx base form (same as the Barbecue Humanities widget), so injected intros match */
+#kbx{background:#1a2621;color:#f0ebdf;font-family:'Nanum Gothic',sans-serif;box-sizing:border-box}
+#kbx *{box-sizing:border-box}
+#kbx .cap{font-family:'Libre Caslon Text',Georgia,serif;text-transform:uppercase;color:#c9b483;margin:0}
+#kbx h1{font-family:'Libre Caslon Text',Georgia,serif;color:#f0ebdf}
+#kbx h1 em{color:#d9a35f}
+#kbx .sub-en{font-family:'Libre Caslon Text',Georgia,serif;color:#c9b483}
+#kbx .ko{font-family:'Noto Serif KR',serif;color:#e0ddd1}
+#kbx .lede{width:100%;color:#c2c4b6;text-align:justify;word-break:keep-all}
+#kbx .lede p:last-child{margin-bottom:0!important}
+#kbx .divider{border-top:1px solid rgba(240,235,223,.35)}
 /* 2026-12-04 category intros (#kbx) : one shared form for KBRI and Research pages, set much smaller, upright, not bold */
 #kbx{padding:30px 24px 24px!important}
 #kbx .cap{font-size:11px!important;letter-spacing:.28em!important}
