@@ -1,5 +1,17 @@
 [
   {
+    "id": "69fbc20ef95a",
+    "source": "Radio Villa María",
+    "title": "Villa María tendrá su primer torneo de asadores",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMHpyMXE0T2dtdW5DOVdjRDEzUENrWnV2ekRubDZ2UnZpby1Fd084RjBoUWNuSVVxLUJmVlFsUWVOSkhWN2I2a19QUFRFdmw5UXBLNTN6NjhxOFFfUldzZlVwMUZocFExdndWeXBFY1diZ1pPTmVtdTRmMDlVMS0xVlZqUjlGS2J3clNPZlFzYlZJT2Yz?oc=5",
+    "query": "Asado Argentina",
+    "published_at": "2026-12-04T09:17:00+00:00",
+    "time": "09:17",
+    "date": "2026-12-04",
+    "title_ko": "비야 마리아, 첫 아사도르 대회 개최",
+    "ko_by": "gemini"
+  },
+  {
     "id": "31bf611fd1a2",
     "source": "Villa María VIVO",
     "title": "30 asadores, un costillar y un vacío: llega el Encuentro de asadores",
@@ -225,18 +237,6 @@
     "time": "22:56",
     "date": "2026-11-30",
     "title_ko": "템플 고등학교 피트마스터스 바비큐 팀, 지역 대회 우승 후 텍사스주 챔피언십 출전 준비",
-    "ko_by": "gemini"
-  },
-  {
-    "id": "11f3ff833ebd",
-    "source": "Diario Huarpe",
-    "title": "Quiénes son los mejores asadores de San Juan: todos los ganadores",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcldHVGoxaEhaMTYyekpaQk9lNFBnYXVuZU5XVVBBTHU4RkIyMmwwQko4UV9ZNWJFS1lYS0w5MmZsMFRMNUtselIxeWg3dU9vMl9TRjJjRElmcUFjSFkwSnpkWGFVOWZkYWUxTTFodVFSRzNSZHJzcS0xNU5Ob0U3enJ1V1RnQmdvX1pWaGhWbUxRYVZDbWVsQ1dhYkJndTdQSWdkeVluZHFrWmRxN0piNw?oc=5",
-    "query": "Asado Argentina",
-    "published_at": "2026-11-30T11:56:58+00:00",
-    "time": "11:56",
-    "date": "2026-11-30",
-    "title_ko": "산후안 최고의 아사도르는 누구… 전체 수상자 명단",
     "ko_by": "gemini"
   }
 ]
