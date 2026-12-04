@@ -1,5 +1,17 @@
 [
   {
+    "id": "3ed81127f080",
+    "source": "Villa María VIVO",
+    "title": "Asadores de cinco provincias y porciones a $20.000: así será el torneo",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVUE2dG9OLTBZR0VUN1VSTkJFcXJZVjczMjJJNGh4aWtsQXhfN3ZFRnM3WjZIZGhuRFVXVkFoTnJiWFBkTzl4SG5udGtLV2lBTl91Ni1jekxtRnpDWkY2SUJleFBfcDFFRWFRNWdFNWRCZVBlN3hUSmRaam1vQk9WX3R1N3hRRlhPR1FVM0wwRngtNGY0SFE?oc=5",
+    "query": "Asado Mundial",
+    "published_at": "2026-12-04T17:57:36+00:00",
+    "time": "17:57",
+    "date": "2026-12-04",
+    "title_ko": "5개 주 아사도르와 1인분 2만 페소: 이렇게 열린다",
+    "ko_by": "gemini"
+  },
+  {
     "id": "0f2bfb2d56ab",
     "source": "Radio Villa María",
     "title": "Villa María tendrá su primer torneo de asadores con 30 participantes",
@@ -225,18 +237,6 @@
     "time": "02:13",
     "date": "2026-12-01",
     "title_ko": "템플고 피트마스터, 주 바비큐 결선 진출",
-    "ko_by": "gemini"
-  },
-  {
-    "id": "2194d47418f0",
-    "source": "KXXV",
-    "title": "Temple High School's Pitmasters barbecue team fires up for Texas state championship after regional wins",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVU5GZU1KLTAzSGxJWGgzdWp1VDV2WnFyaHFJaUVCNU9rRlF5NDZBYnpqRk9KaGJfYjRGVnlJSkFORWhJZ3hGbUEyRHBfN1M4Qml5UGVCaGRVcFltaUVyTmVSQnNpbzBEczNLUVJCd0paSWlGd1FOd1lMMG0xeHlIbE8wMlZ5MjZ3Q0JicmdmR21qcVdiR0dTZ2gtM3dTSVdDaUFzNkRpODlIdDdCNVVWek4zeGhUeXUyNjIzLW5kdU5GSzdsNzlxSkdNRFNmRWV4NUYyUEZ3?oc=5",
-    "query": "NBBQA",
-    "published_at": "2026-11-30T22:56:43+00:00",
-    "time": "22:56",
-    "date": "2026-11-30",
-    "title_ko": "템플 고등학교 피트마스터스 바비큐 팀, 지역 대회 우승 후 텍사스주 챔피언십 출전 준비",
     "ko_by": "gemini"
   }
 ]
