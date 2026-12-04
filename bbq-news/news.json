@@ -144,6 +144,18 @@
     "ko_by": "gemini"
   },
   {
+    "id": "cb46e906f94a",
+    "source": "Thaipost.net",
+    "title": "บาร์บีคิวพลาซ่า ส่งแคมเปญ ‘สุขเลือกได้’ รับเทศกาลส่งท้ายปี เปิด 3 ราคา ให้ลูกค้าจัดเมนูตามความชอบ",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kVlZLaF8tNXRCYS15dHNuYVFuY0dmV3JQQ0RqMkdnbjd4T1ZqNGtRcDJsdHlENHdUejVyV0VuSS16aUFpM2JwamtjdXNmVEJ2Tmwwa1BpQ3JLdw?oc=5",
+    "query": "Barbecue Thailand",
+    "published_at": "2026-12-02T04:31:05+00:00",
+    "time": "04:31",
+    "date": "2026-12-02",
+    "title_ko": "바비큐 플라자, 연말 맞아 '선택하는 행복' 캠페인 선보여… 3가지 가격대 취향별 메뉴 제공",
+    "ko_by": "gemini"
+  },
+  {
     "id": "d1b187b5d198",
     "source": "소셜밸류",
     "title": "아임에코, 서울바비큐페스티벌에 다회용기 약 4만 개 공급…반납시설 분산 운영",
@@ -225,18 +237,6 @@
     "time": "11:56",
     "date": "2026-11-30",
     "title_ko": "산후안 최고의 아사도르는 누구… 전체 수상자 명단",
-    "ko_by": "gemini"
-  },
-  {
-    "id": "b905fd435b5b",
-    "source": "Dellows News",
-    "title": "日本初のKCBS公式BBQコンテスト、瀬戸市で11月29日開催",
-    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9mME9FMGc0YWlaYUR0cHN5WFF4N0M3Q29sc3dJRUp3MW12X2tCVk9QVG5lMHQ4aWtTbWgwdjdiUm0yeVlXY0pR?oc=5",
-    "query": "バーベキュー大会",
-    "published_at": "2026-11-29T16:52:12+00:00",
-    "time": "16:52",
-    "date": "2026-11-29",
-    "title_ko": "일본 첫 KCBS 공식 바비큐 대회, 세토시서 11월 29일 개최",
     "ko_by": "gemini"
   }
 ]
