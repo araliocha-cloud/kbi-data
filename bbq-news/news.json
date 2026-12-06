@@ -1,5 +1,17 @@
 [
   {
+    "id": "8c58a87caaeb",
+    "source": "이투데이",
+    "title": "서울시, 바비큐 페스티벌 2만800명",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5TXzItTnpYaVNUdVhZbGUxQ3lGWndmSDJwSzFwM0c1cDQycnd0VEFMSXhFVlBWa1Nmc2Franllc2J2WENFdmRUVFRFaWc3QVpiZWc4aEk4MDgxOFVSVUJWTVhLWjZUbEpQ?oc=5",
+    "query": "바베큐 페스티벌",
+    "published_at": "2026-12-05T17:07:40+00:00",
+    "time": "17:07",
+    "date": "2026-12-05",
+    "title_ko": "서울시, 바비큐 페스티벌 2만800명",
+    "ko_by": "original"
+  },
+  {
     "id": "c46a18b094f7",
     "source": "전자신문",
     "title": "2025 서울바비큐페스티벌 오뚜기 부스 현장. 〈자료 오뚜기〉",
@@ -225,18 +237,6 @@
     "time": "19:37",
     "date": "2026-12-01",
     "title_ko": "바비큐 팀 '더 주스 브라더스', 파타고니아 국제대회서 은·동메달 획득",
-    "ko_by": "gemini"
-  },
-  {
-    "id": "2194d47418f0",
-    "source": "KXXV",
-    "title": "Temple High School's Pitmasters barbecue team fires up for Texas state championship after regional wins",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVU5GZU1KLTAzSGxJWGgzdWp1VDV2WnFyaHFJaUVCNU9rRlF5NDZBYnpqRk9KaGJfYjRGVnlJSkFORWhJZ3hGbUEyRHBfN1M4Qml5UGVCaGRVcFltaUVyTmVSQnNpbzBEczNLUVJCd0paSWlGd1FOd1lMMG0xeHlIbE8wMlZ5MjZ3Q0JicmdmR21qcVdiR0dTZ2gtM3dTSVdDaUFzNkRpODlIdDdCNVVWek4zeGhUeXUyNjIzLW5kdU5GSzdsNzlxSkdNRFNmRWV4NUYyUEZ3?oc=5",
-    "query": "NBBQA",
-    "published_at": "2026-12-01T14:32:12+00:00",
-    "time": "14:32",
-    "date": "2026-12-01",
-    "title_ko": "지역 대회 우승 거둔 템플 고등학교 '피트마스터스' 바비큐팀, 텍사스 주 챔피언십 출격 준비",
     "ko_by": "gemini"
   }
 ]
