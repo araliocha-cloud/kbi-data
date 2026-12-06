@@ -1,5 +1,17 @@
 [
   {
+    "id": "fc53acb65ae1",
+    "source": "중도일보",
+    "title": "[홍성다문화] 글로벌 바비큐 페스티벌, 캄보디아 전통 음식에 방문객들 ‘큰 호응’",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1mYjdtS1JfWmV4ZzNhV1pwLXFJaHJGeG8xUWJaMmYyYWhscTV3VE43N2JKNjBRaVFtZkpJVFZfSzFtU2xHWVlyUGNtTngzQV93U1RHQzM0XzhPUGtkaVFTNVNSMVBsOTNoM1Zxag?oc=5",
+    "query": "바베큐 페스티벌",
+    "published_at": "2026-12-06T05:18:18+00:00",
+    "time": "05:18",
+    "date": "2026-12-06",
+    "title_ko": "[홍성다문화] 글로벌 바비큐 페스티벌, 캄보디아 전통 음식에 방문객들 ‘큰 호응’",
+    "ko_by": "original"
+  },
+  {
     "id": "8c58a87caaeb",
     "source": "이투데이",
     "title": "서울시, 바비큐 페스티벌 2만800명",
@@ -226,17 +238,5 @@
     "date": "2026-12-02",
     "title_ko": "아임에코, 서울바비큐페스티벌에 다회용기 약 4만 개 공급…반납시설 분산 운영",
     "ko_by": "original"
-  },
-  {
-    "id": "d09c44345f29",
-    "source": "HLN",
-    "title": "BBQ-ploeg The Juice Brothers verovert zilver en brons op internationale wedstrijd in Patagonië",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVUY0S1A5QnhnVVBWNHdObXFoTEdoWVdja2VPMFFvdGtndXhBaGE2Y1hyOGd4NFN6Rl9mSzU2dDhwdDg1Umw2SFp0Q1d5RjlNbXFTa0xXd3dhUkxqSDVJM2lwRWFwbDRYZlczTElhV1pTaGdlS1psSnJwWnV2WkpreGFaOFZIZW83M1RVV1plRWxyQUR2UGtOQnRXdF85X0RTUEJHa29oUHRJcWMzX2tMeFNuZzJRb1gtdEE5WVlvU0pqNGZodHVyVE9idkd2aGc?oc=5",
-    "query": "Barbecue Nederland",
-    "published_at": "2026-12-01T19:37:00+00:00",
-    "time": "19:37",
-    "date": "2026-12-01",
-    "title_ko": "바비큐 팀 '더 주스 브라더스', 파타고니아 국제대회서 은·동메달 획득",
-    "ko_by": "gemini"
   }
 ]
