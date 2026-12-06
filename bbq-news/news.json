@@ -1,5 +1,17 @@
 [
   {
+    "id": "b012d9fa9983",
+    "source": "Fortaleza Granate",
+    "title": "Agasajo a los campeones: Asado con ex jugadores a 30 años de la Copa Conmebol 1996",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMFNWcVVWYlJUbXlkZWhqa0cwclhjMFhFS3RtQlRPcThDRmxQdjJ1WVRseVozMEZBSmhBY3pHRFpBZlBnRWdGNF92UTdUajlRZHd6WllDV3d4VVE4bUNhZ3VRLU5YQWNvblBUWEdtOW9QMkZ0OS1qMWhXZ1JKODFhdXhPdFFSODR4MkV0bXQtVEJLOHBJTUdSb0pySnlKWnRpWklJS2d5UFVfZlNwb1dqczVod0Y?oc=5",
+    "query": "Asado Argentina",
+    "published_at": "2026-12-06T13:31:13+00:00",
+    "time": "13:31",
+    "date": "2026-12-06",
+    "title_ko": "우승팀 환영 행사: 1996년 CONMEBOL 컵 30주년을 맞아 전직 선수들과 함께하는 바비큐 파티",
+    "ko_by": "fallback"
+  },
+  {
     "id": "fc53acb65ae1",
     "source": "중도일보",
     "title": "[홍성다문화] 글로벌 바비큐 페스티벌, 캄보디아 전통 음식에 방문객들 ‘큰 호응’",
@@ -226,17 +238,5 @@
     "date": "2026-12-02",
     "title_ko": "바비큐 플라자, 연말 맞아 '선택하는 행복' 캠페인 선보여… 3가지 가격대 취향별 메뉴 제공",
     "ko_by": "gemini"
-  },
-  {
-    "id": "d1b187b5d198",
-    "source": "소셜밸류",
-    "title": "아임에코, 서울바비큐페스티벌에 다회용기 약 4만 개 공급…반납시설 분산 운영",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96TXJqeDFmeGJ4LVhTckFJOVNSYmpLWV93UVJ1bTM0WHZsYU1PNGktbHl2aE1UX0p4akxWTE95enpWM0k2Sl9sSGdEQ0tselYwcEMwQjJreS1JTUFZOE5xXzI2RXpFWTBsc0F2a9IBbEFVX3lxTE96TXJqeDFmeGJ4LVhTckFJOVNSYmpLWV93UVJ1bTM0WHZsYU1PNGktbHl2aE1UX0p4akxWTE95enpWM0k2Sl9sSGdEQ0tselYwcEMwQjJreS1JTUFZOE5xXzI2RXpFWTBsc0F2aw?oc=5",
-    "query": "바베큐 페스티벌",
-    "published_at": "2026-12-02T02:25:01+00:00",
-    "time": "02:25",
-    "date": "2026-12-02",
-    "title_ko": "아임에코, 서울바비큐페스티벌에 다회용기 약 4만 개 공급…반납시설 분산 운영",
-    "ko_by": "original"
   }
 ]
