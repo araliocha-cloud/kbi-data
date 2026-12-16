@@ -14,30 +14,39 @@
     : { title: '세계 바비큐 뉴스', more: '기사 읽기', back: '목록으로', src: '출처', pub: '발행', loading: '불러오는 중', fail: '뉴스를 불러오지 못했다. 잠시 뒤 다시 열어 보길 바란다.' };
   var CAT = { 'BBQ 월드컵': 'BBQ World Cup', '대회': 'Competition', '산업': 'Industry', '연구': 'Research', '한국': 'Korea' };
 
-  var css = '#wbn-news{font-family:"나눔고딕",NanumGothic,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:#222;max-width:860px;margin:0 auto;line-height:1.7;word-break:keep-all}' +
+  var dark = box.getAttribute('data-theme') === 'dark';
+  var C = dark
+    ? { bg: '#171A16', text: '#EDE9DE', head: '#EDE9DE', dim: '#8F8B80', line: '#2A2F28', acc: '#DCB247', link: '#A67246', font: "'Noto Serif KR','Pretendard','Noto Sans KR',serif" }
+    : { bg: 'transparent', text: '#222', head: '#1a1a1a', dim: '#555', line: '#e3ded6', acc: '#a5321e', link: '#a5321e', font: '"나눔고딕",NanumGothic,"Apple SD Gothic Neo","Malgun Gothic",sans-serif' };
+  var css = '#wbn-news{display:block;box-sizing:border-box;background:' + C.bg + ';color:' + C.text + ';font-family:' + C.font + ';line-height:1.7;word-break:keep-all;padding:' + (dark ? '56px 24px 72px' : '0') + '}' +
+    '#wbn-news *{box-sizing:border-box;font-family:inherit}' +
+    '#wbn-news .wbn-in{max-width:860px;margin:0 auto}' +
+    '#wbn-news .wbn-kicker{font-size:12px;letter-spacing:.22em;color:' + C.acc + ';font-weight:700}' +
+    '#wbn-news h1.wbn-h1{font-size:clamp(28px,4.4vw,42px);font-weight:600;line-height:1.25;margin:10px 0 18px;color:' + C.head + '}' +
     '#wbn-news .wbn-banner{display:block;width:100%;height:auto;border-radius:6px;margin:0 0 18px}' +
-    '#wbn-news .wbn-lede{color:#555;font-size:15px;text-align:justify;margin:0 0 26px;line-height:1.9}' +
-    '#wbn-news .wbn-card{display:block;padding:20px 0;border-top:1px solid #e3ded6;text-decoration:none;color:inherit}' +
-    '#wbn-news .wbn-card:last-child{border-bottom:1px solid #e3ded6}' +
-    '#wbn-news .wbn-card:hover .wbn-t{color:#a5321e}' +
-    '#wbn-news .wbn-meta{display:block;color:#a5321e;font-size:12px;letter-spacing:.04em;margin-bottom:6px}' +
-    '#wbn-news .wbn-t{display:block;font-size:19px;font-weight:700;line-height:1.45;margin-bottom:8px;color:#1a1a1a}' +
-    '#wbn-news .wbn-s{display:block;font-size:15px;color:#555;text-align:justify}' +
-    '#wbn-news .wbn-m{display:inline-block;margin-top:8px;font-size:13px;color:#a5321e}' +
-    '#wbn-news .wbn-lead .wbn-t{font-size:24px}' +
-    '#wbn-news h2.wbn-h{font-size:26px;line-height:1.4;margin:6px 0 18px;color:#1a1a1a}' +
-    '#wbn-news .wbn-body p{font-size:16px;text-align:justify;text-indent:1em;margin:0 0 16px;line-height:1.9}' +
-    '#wbn-news .wbn-body p.wbn-srcp{text-indent:0;font-size:14px;color:#666;border-top:1px solid #e3ded6;padding-top:14px;margin-top:24px}' +
-    '#wbn-news a.wbn-x{color:#a5321e;text-decoration:underline}' +
-    '#wbn-news .wbn-back{display:inline-block;margin-top:18px;padding:9px 18px;border:1px solid #a5321e;border-radius:4px;color:#a5321e;text-decoration:none;font-size:14px}' +
-    '#wbn-news .wbn-pub{margin-top:26px;font-size:13px;color:#888}';
+    '#wbn-news .wbn-lede{color:' + C.dim + ';font-size:15px;text-align:justify;margin:0 0 26px;line-height:1.9}' +
+    '#wbn-news .wbn-card{display:block;padding:22px 0;border-top:1px solid ' + C.line + ';text-decoration:none;color:inherit}' +
+    '#wbn-news .wbn-card.wbn-lead{border-top:3px solid ' + C.acc + '}' +
+    '#wbn-news .wbn-card:hover .wbn-t{color:' + C.acc + '}' +
+    '#wbn-news .wbn-meta{display:block;color:' + C.link + ';font-size:12px;letter-spacing:.06em;margin-bottom:6px}' +
+    '#wbn-news .wbn-t{display:block;font-size:20px;font-weight:600;line-height:1.45;margin-bottom:8px;color:' + C.head + '}' +
+    '#wbn-news .wbn-s{display:block;font-size:15px;color:' + C.dim + ';text-align:justify}' +
+    '#wbn-news .wbn-m{display:inline-block;margin-top:8px;font-size:13px;color:' + C.acc + '}' +
+    '#wbn-news .wbn-lead .wbn-t{font-size:25px}' +
+    '#wbn-news h2.wbn-h{font-size:clamp(22px,3vw,30px);font-weight:600;line-height:1.4;margin:8px 0 22px;color:' + C.head + '}' +
+    '#wbn-news .wbn-body p{font-size:16.5px;text-align:justify;text-indent:1em;margin:0 0 1.05em;line-height:1.9;color:' + C.text + '}' +
+    '#wbn-news .wbn-body p.wbn-srcp{text-indent:0;font-size:13px;color:' + C.dim + ';border-top:1px solid ' + C.line + ';padding-top:14px;margin-top:24px;word-break:break-all;text-align:left}' +
+    '#wbn-news a.wbn-x{color:' + C.link + ';text-decoration:underline;text-underline-offset:3px}' +
+    '#wbn-news a.wbn-x:hover{color:' + C.acc + '}' +
+    '#wbn-news .wbn-back{display:inline-block;margin-top:18px;padding:9px 18px;border:1px solid ' + C.acc + ';border-radius:3px;color:' + C.acc + ';text-decoration:none;font-size:14px}' +
+    '#wbn-news .wbn-pub{margin-top:26px;font-size:13px;color:' + C.dim + '}';
   var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
 
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
   function pick(o) { if (!o) return ''; if (typeof o === 'string') return o; return o[lang] || o.ko || o.en || ''; }
   function cat(c) { return lang === 'en' ? (CAT[c] || c) : c; }
   function dot(d) { return String(d || '').replace(/-/g, '. '); }
-  function link(u, t) { var a = el('a', 'wbn-x', t); if (/^https?:\/\//.test(u)) { a.href = u; a.target = '_blank'; a.rel = 'noopener'; } return a; }
+  function link(u, t) { var a = el('a', 'wbn-x', t); if (/^https?:/.test(u)) { a.href = u; a.target = '_blank'; a.rel = 'noopener'; } return a; }
   function inline(p, text) {
     var re = /\[([^\]]+)\]\((https?:[^)\s]+)\)/g, last = 0, m;
     while ((m = re.exec(text))) { p.appendChild(document.createTextNode(text.slice(last, m.index))); p.appendChild(link(m[2], m[1])); last = re.lastIndex; }
@@ -46,8 +55,17 @@
   function pub() { var p = el('p', 'wbn-pub', T.pub + ' : '); p.appendChild(link('https://iobsf.org/fire.html#world-barbecue-news', 'IOBSF (International Outdoor Barbecue Sports Federation)')); return p; }
 
   var DATA = null;
+  var host = box;
+  function frame() {
+    host.innerHTML = '';
+    var inn = el('div', 'wbn-in');
+    inn.appendChild(el('div', 'wbn-kicker', 'WORLD BARBECUE NEWS'));
+    host.appendChild(inn);
+    return inn;
+  }
   function list() {
-    box.innerHTML = '';
+    var box = frame();
+    box.appendChild(el('h1', 'wbn-h1', T.title));
     var h = DATA.header || {};
     if (h.image) { var img = el('img', 'wbn-banner'); img.src = h.image; img.alt = T.title; box.appendChild(img); }
     if (h.lede) box.appendChild(el('p', 'wbn-lede', pick(h.lede)));
@@ -62,7 +80,7 @@
     box.appendChild(pub());
   }
   function view(it) {
-    box.innerHTML = '';
+    var box = frame();
     box.appendChild(el('span', 'wbn-meta', (it.category ? cat(it.category) + '  |  ' : '') + dot(it.date)));
     box.appendChild(el('h2', 'wbn-h', pick(it.title)));
     var body = el('div', 'wbn-body');
@@ -73,7 +91,7 @@
     box.appendChild(body);
     var back = el('a', 'wbn-back', T.back); back.href = '#wbn-list'; box.appendChild(back);
     box.appendChild(pub());
-    try { box.scrollIntoView({ block: 'start' }); } catch (e) {}
+    try { host.scrollIntoView({ block: 'start' }); } catch (e) {}
   }
   function route() {
     if (!DATA) return;
