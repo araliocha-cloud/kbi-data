@@ -62,7 +62,6 @@
   }
   function list() {
     var box = frame();
-    box.appendChild(el('h1', 'wbn-h1', T.title));
     var h = DATA.header || {};
     if (h.image) { var img = el('img', 'wbn-banner'); img.src = h.image; img.alt = T.title; box.appendChild(img); }
     if (h.lede) box.appendChild(el('p', 'wbn-lede', pick(h.lede)));
