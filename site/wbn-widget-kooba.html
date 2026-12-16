@@ -14,7 +14,7 @@
   var dark = box.getAttribute('data-theme') === 'dark';
   var C = dark
     ? { bg: '#171A16', text: '#EDE9DE', head: '#EDE9DE', dim: '#8F8B80', line: '#2A2F28', acc: '#DCB247', link: '#A67246', font: "'Noto Serif KR','Pretendard','Noto Sans KR',serif" }
-    : { bg: 'transparent', text: '#222', head: '#1a1a1a', dim: '#555', line: '#e3ded6', acc: '#8a6a2f', link: '#8a6a2f', font: '"나눔고딕",NanumGothic,"Apple SD Gothic Neo","Malgun Gothic",sans-serif' };
+    : { bg: 'transparent', text: '#222', head: '#1a1a1a', dim: '#555', line: '#e3ded6', acc: '#8a6a2f', link: '#8a6a2f', font: 'inherit' };
   var css = '#wbn-news{display:block;box-sizing:border-box;background:' + C.bg + ';color:' + C.text + ';font-family:' + C.font + ';line-height:1.7;word-break:keep-all;padding:' + (dark ? '56px 24px 72px' : '28px 18px 40px') + '}' +
     '#wbn-news *{box-sizing:border-box;font-family:inherit}' +
     '#wbn-news .wbn-in{max-width:860px;margin:0 auto}' +
