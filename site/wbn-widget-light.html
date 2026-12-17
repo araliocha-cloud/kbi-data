@@ -95,7 +95,36 @@
     });
     pager(box, page);
     box.appendChild(pub());
-    if (jump) { try { host.scrollIntoView({ block: 'start' }); } catch (e) {} }
+    if (jump) toTop();
+  }
+  function coverAtTop() {
+    var off = 0, seen = [];
+    for (var pass = 0; pass < 4; pass++) {
+      var y = off + 2, found = false;
+      [0.15, 0.5, 0.85].forEach(function (fx) {
+        var e = document.elementFromPoint(window.innerWidth * fx, y);
+        while (e && e !== document.body && e !== document.documentElement) {
+          if (host.contains(e) || e.contains(host)) break;
+          var ps = getComputedStyle(e).position;
+          if ((ps === 'fixed' || ps === 'sticky') && seen.indexOf(e) < 0) {
+            var b = e.getBoundingClientRect().bottom;
+            if (b > off && b < window.innerHeight * 0.6) { off = b; found = true; }
+            seen.push(e); break;
+          }
+          e = e.parentElement;
+        }
+      });
+      if (!found) break;
+    }
+    return off;
+  }
+  function toTop() {
+    try { host.scrollIntoView({ block: 'start' }); } catch (e) {}
+    var fix = function () {
+      var off = coverAtTop(), top = host.getBoundingClientRect().top;
+      if (top < off + 12) window.scrollBy(0, top - off - 16);
+    };
+    setTimeout(fix, 60); setTimeout(fix, 350);
   }
   function view(it) {
     var box = frame();
@@ -110,7 +139,7 @@
     var idx = (DATA.items || []).indexOf(it), pg = idx < 0 ? 1 : Math.floor(idx / PER) + 1;
     var back = el('a', 'wbn-back', T.back); back.href = pg > 1 ? '#wbn-page-' + pg : '#wbn-list'; box.appendChild(back);
     box.appendChild(pub());
-    try { host.scrollIntoView({ block: 'start' }); } catch (e) {}
+    toTop();
   }
   function route() {
     if (!DATA) return;
