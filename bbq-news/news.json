@@ -60,6 +60,18 @@
     "ko_by": "original"
   },
   {
+    "id": "625312d25d60",
+    "source": "Expresión del Sur",
+    "title": "El Carril prepara su décimo Concurso del Asado para el próximo verano",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaWhhNFJsWEc1Z05UUGNxZEhBWnZyc0h6QnBFR3hIal9XaXdoSE9janlWVi1KbVVfSEtnUU9CNWtCdGZJWk5uclJmOE1fNlhZam0zT0paR1kwR24yd3BNSk5YMnlxdEMyMUx5WWNsOWpYX0ctcm9VQ3RGY1AyOXMwbXBHUkhkNlE3WDAyVW9mUzZ2cUlGY1RFcmtTQVNXQ21hUUZvaU5ad3N1MjhDUk0xRTY5V1U3Y1k?oc=5",
+    "query": "Asado Chile",
+    "published_at": "2026-12-19T18:00:00+00:00",
+    "time": "18:00",
+    "date": "2026-12-19",
+    "title_ko": "엘 카릴(El Carril), 내년 여름 제10회 바비큐 대회 준비 중",
+    "ko_by": "fallback"
+  },
+  {
     "id": "34b978bb3729",
     "source": "WLOX",
     "title": "Smokin’ the Sip barbecue contest returns to Moss Point with more than 40 teams",
@@ -225,18 +237,6 @@
     "time": "22:37",
     "date": "2026-12-15",
     "title_ko": "비야데테손테펙, 9개 지역 바르바코아와 최고 살사 경연 미식 축제 준비",
-    "ko_by": "gemini"
-  },
-  {
-    "id": "1a0b546b7661",
-    "source": "La Silla Rota",
-    "title": "Conoce las actividades del Tercer Festival de la Barbacoa en Hidalgo",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUThQeGlnS2hxWHJNYy05cFJhM3YtS0k2QU5NLS1rYXdVYm81ekR4TW1fTlExVV9samx3bVpaY0FqRUZZSEtNU2dMWVNRSFVwY3JNMUVZdl9kS1dUaENPaTdOV0k1Z2o2U3BLaDZQMGRvNE94aUxuNWdTbFBBR2pfSHBWeHdSeDh2NEhNZWxFQjdBSnd3VjVQbUk3bGIxSzJkNlZmMFFEZDAwZmpVdk5xYVJGd3FGYjRvLWUyNnhLenZVZEI5T0hN?oc=5",
-    "query": "Barbacoa México",
-    "published_at": "2026-12-15T20:53:27+00:00",
-    "time": "20:53",
-    "date": "2026-12-15",
-    "title_ko": "이달고 제3회 바르바코아 축제 주요 행사 소개",
     "ko_by": "gemini"
   }
 ]
