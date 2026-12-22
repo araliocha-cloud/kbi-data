@@ -55,7 +55,7 @@
     { "label": "Caribbean BBQ Assoc.", "query": "Caribbean BBQ Association", "hl": "en-US", "gl": "US", "ceid": "US:en", "max_items": 5 },
     { "label": "IOBSF", "query": "국제아웃도어바비큐스포츠연맹", "hl": "ko", "gl": "KR", "ceid": "KR:ko", "max_items": 8 },
     { "label": "KOOBA", "query": "한국아웃도어바비큐협회", "hl": "ko", "gl": "KR", "ceid": "KR:ko", "max_items": 6 },
-    { "label": "KBRI", "query": "한국바비큐연구원", "hl": "ko", "gl": "KR", "ceid": "KR:ko", "max_items": 6 },
+    { "label": "KBRI", "query": "대한바비큐연구원 OR 한국바비큐연구원", "hl": "ko", "gl": "KR", "ceid": "KR:ko", "max_items": 6 },
     { "label": "Korea Barbecue University", "query": "Korea Barbecue University", "hl": "ko", "gl": "KR", "ceid": "KR:ko", "max_items": 5 },
     { "label": "Barbecue World Cup", "query": "바비큐 월드컵", "hl": "ko", "gl": "KR", "ceid": "KR:ko", "max_items": 8 },
     { "label": "AOBE 전시회", "query": "亚洲户外厨房及烧烤设备展览会", "hl": "zh-TW", "gl": "TW", "ceid": "TW:zh-Hant", "max_items": 8 },
