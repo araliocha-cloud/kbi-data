@@ -60,18 +60,6 @@
     "ko_by": "original"
   },
   {
-    "id": "2b20cc6c7ef8",
-    "source": "Diario Vía Libre",
-    "title": "Festival de la Barbacoa reunió a 9 municipios",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTTVqVll1bmRpYngzWU5nOTRYejRVUU9xZG54VWJwSnNaaEdjQlR5ZUhsbHhHNG5xSHRpeDNNcVFnemd5WVRJU2ZiY0VRQmE4S2Ztc2NVazNlRGctU2JlbXBnbjJLWkxicE9qcWRjM0xFVko0QWtoWnJZcFBpZTA1SkZB?oc=5",
-    "query": "Barbacoa México",
-    "published_at": "2026-12-21T00:50:06+00:00",
-    "time": "00:50",
-    "date": "2026-12-21",
-    "title_ko": "바르바코아 축제, 9개 지자체 한자리에",
-    "ko_by": "gemini"
-  },
-  {
     "id": "aa32665adf38",
     "source": "뉴스파고",
     "title": "홍성군, 2026 글로벌바비큐페스티벌 평가보고회 개최...매출 15억 7400만 원으로 전년 대비 14.9% 증가",
@@ -82,6 +70,18 @@
     "date": "2026-12-18",
     "title_ko": "홍성군, 2026 글로벌바비큐페스티벌 평가보고회 개최...매출 15억 7400만 원으로 전년 대비 14.9% 증가",
     "ko_by": "original"
+  },
+  {
+    "id": "2b20cc6c7ef8",
+    "source": "Diario Vía Libre",
+    "title": "Festival de la Barbacoa reunió a 9 municipios",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTTVqVll1bmRpYngzWU5nOTRYejRVUU9xZG54VWJwSnNaaEdjQlR5ZUhsbHhHNG5xSHRpeDNNcVFnemd5WVRJU2ZiY0VRQmE4S2Ztc2NVazNlRGctU2JlbXBnbjJLWkxicE9qcWRjM0xFVko0QWtoWnJZcFBpZTA1SkZB?oc=5",
+    "query": "Barbacoa México",
+    "published_at": "2026-12-21T00:50:06+00:00",
+    "time": "00:50",
+    "date": "2026-12-21",
+    "title_ko": "바르바코아 축제, 9개 지자체 한자리에",
+    "ko_by": "gemini"
   },
   {
     "id": "3cb999579f2e",
