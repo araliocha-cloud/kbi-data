@@ -48,18 +48,6 @@
     "ko_by": "original"
   },
   {
-    "id": "aa32665adf38",
-    "source": "뉴스파고",
-    "title": "홍성군, 2026 글로벌바비큐페스티벌 평가보고회 개최...매출 15억 7400만 원으로 전년 대비 14.9% 증가",
-    "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1NVU1rc3ZocUpKNDJYMW56eDlWYVdiR1lYVGM3aG1idWZ6OTRJSzdVMEhrVmxxcTJwV1FoUjROQzlHMWFp?oc=5",
-    "query": "바비큐 대회",
-    "published_at": "2026-12-18T00:41:00+00:00",
-    "time": "00:41",
-    "date": "2026-12-18",
-    "title_ko": "홍성군, 2026 글로벌바비큐페스티벌 평가보고회 개최...매출 15억 7400만 원으로 전년 대비 14.9% 증가",
-    "ko_by": "original"
-  },
-  {
     "id": "2b20cc6c7ef8",
     "source": "Diario Vía Libre",
     "title": "Festival de la Barbacoa reunió a 9 municipios",
@@ -168,6 +156,18 @@
     "ko_by": "original"
   },
   {
+    "id": "aa32665adf38",
+    "source": "뉴스파고",
+    "title": "홍성군, 2026 글로벌바비큐페스티벌 평가보고회 개최...매출 15억 7400만 원으로 전년 대비 14.9% 증가",
+    "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1NVU1rc3ZocUpKNDJYMW56eDlWYVdiR1lYVGM3aG1idWZ6OTRJSzdVMEhrVmxxcTJwV1FoUjROQzlHMWFp?oc=5",
+    "query": "바비큐 대회",
+    "published_at": "2026-12-18T00:41:00+00:00",
+    "time": "00:41",
+    "date": "2026-12-18",
+    "title_ko": "홍성군, 2026 글로벌바비큐페스티벌 평가보고회 개최...매출 15억 7400만 원으로 전년 대비 14.9% 증가",
+    "ko_by": "original"
+  },
+  {
     "id": "28e1e70f3afe",
     "source": "매일일보",
     "title": "홍성군, 바비큐페스티벌 평가보고회 개최…체류형 관광 확대 모색",
@@ -225,18 +225,6 @@
     "time": "06:55",
     "date": "2026-12-16",
     "title_ko": "슈하스코에서 가우샹 타이틀까지: 이비라 풋살, 인구 7천 명 도시 역사적 결승 올려놓다",
-    "ko_by": "gemini"
-  },
-  {
-    "id": "29315188f987",
-    "source": "Vocales Online Radio",
-    "title": "Festival de la Barbacoa impulsa a productores regionales",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOG90RXFLOGhPZExpQkgxMHdscVc3b2w3Y2dVdUhHYmFtak9FX2F1azZfU3B4VWkxTDM0d2toQWpPalFDeUlWdHNUdkxYZWpUNTJIZHhmN1M2ZkFmb0t3bWxRM2NXYkZoSUlVa05hZnRRcjRaQTN1LXRfR0lEM0pIM1BGNVNySUJpcVB6aDVFbVpQWmxhTVIwNXlJOWVDODBudl92aFN6V1dCazB0MllCNGhEdmU?oc=5",
-    "query": "Barbacoa México",
-    "published_at": "2026-12-16T04:14:53+00:00",
-    "time": "04:14",
-    "date": "2026-12-16",
-    "title_ko": "바르바코아 축제, 지역 생산자 활성화 이끈다",
     "ko_by": "gemini"
   }
 ]
