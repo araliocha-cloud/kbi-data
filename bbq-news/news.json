@@ -12,6 +12,18 @@
     "ko_by": "gemini"
   },
   {
+    "id": "39dbd155110f",
+    "source": "KCLY Radio",
+    "title": "Big Belt Buckle BBQ Competition Coming to Abilene Next April",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRnFLTTlyWWVrbEJzTHFSaUNWOXFJXzQ0UTM5ZEU1QThpd2JVMlZXVHdldzVmRmFRUTZKaTl6dUN0Q3dWN2FoYmt0cDBFNlAzOVRtSDRiSU4yZThraHlReVlyUkVxQ2ZuMjhGVUNXZnpUTUc0RURQaGs1ZDJPal90MXMtZTR1MXZyUGdsenBoMUFfUQ?oc=5",
+    "query": "KCBS",
+    "published_at": "2026-12-22T20:24:43+00:00",
+    "time": "20:24",
+    "date": "2026-12-22",
+    "title_ko": "내년 4월 아빌린서 빅 벨트 버클 바비큐 대회 개최",
+    "ko_by": "gemini"
+  },
+  {
     "id": "8501241a1215",
     "source": "Nieuwsblad",
     "title": "Barbecueteam De Fielesoofen scoort op internationale wedstrijd in Chili",
@@ -225,18 +237,6 @@
     "time": "04:14",
     "date": "2026-12-16",
     "title_ko": "바르바코아 축제, 지역 생산자 활성화 이끈다",
-    "ko_by": "gemini"
-  },
-  {
-    "id": "57a255a2400b",
-    "source": "agendahidalguense",
-    "title": "Impulsan a productores hidalguenses con el Tercer Festival de la Barbacoa Región Cuenca de México 2026",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNG56QlowZk14bWk0WTRtVXJTSENiYVJYYlprSHVydGdXdUFvNGZCOXg1eG1ZeURYeFVIWklydEZTZVMzNGpIUjdtMFB4cXhSOXJhRGt3bzZ5SWhWcUpocnJ2ZWJyTGY2MGFSWUJXQ0xBVjdRMGNGbWRTa2FfT2wxYkNyd2U2N3hqZXpsRTdNUmFMQWxfb2ozMFR1bjZqR1QwZDU0M1FrcVZOTkhWd2MzS3BvYzZmQmtoQm1YZ0xKZWZRckc2WVc5LWxBSlhtSWYteE9ocm5JSGQ?oc=5",
-    "query": "Barbacoa México",
-    "published_at": "2026-12-16T02:31:11+00:00",
-    "time": "02:31",
-    "date": "2026-12-16",
-    "title_ko": "제3회 2026 멕시코 쿠엔카 지역 바르바코아 축제로 이달고 생산자 지원",
     "ko_by": "gemini"
   }
 ]
