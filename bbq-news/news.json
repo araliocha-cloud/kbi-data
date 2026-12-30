@@ -1,5 +1,17 @@
 [
   {
+    "id": "533fb7dd2117",
+    "source": "Herald-Zeitung",
+    "title": "Mighty Oak BBQ brings competition-style barbecue home to New Braunfels",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQS205T28zaENnMHVWZlJrbEVEa2xBNUd5RFJUSmFDaVlHR01ZY19nZXlpbzhUYzFVbGMwVVZTRER3TjFnWnJGLVk2Z0JlQWVxSTR0azRXVEpzeGZxYjQ3Skk2UV9tSVVIeUtvZDQ2VnkzMFNubXU1VVB0NmwzN20xTGtKR1RLQms2WlcwbDFrc1FTQXZnLUpEV2FJVWp4NW1Gemc0OWZpcmJLQjdxZTZyR3MxVElTMHN2YVFQZHBudm5JaXpYSnZEXzlfRGlJcFpqUHFseEY1VEU5NXEtODVsSkpJR2dWZ00?oc=5",
+    "query": "Barbecue Malaysia",
+    "published_at": "2026-12-30T20:34:00+00:00",
+    "time": "20:34",
+    "date": "2026-12-30",
+    "title_ko": "마이티 오크 바비큐, 뉴브라운펠스에 대회식 바비큐 선보인다",
+    "ko_by": "gemini"
+  },
+  {
     "id": "7c20248c6478",
     "source": "Bluffton Today",
     "title": "Bluffton Rotary holds successful Smokin’ For Scholarships BBQ Competition",
@@ -72,15 +84,15 @@
     "ko_by": "gemini"
   },
   {
-    "id": "864dcc5dc670",
-    "source": "WISH-TV",
+    "id": "e79fff4dc692",
+    "source": "NewsBreak: Local News & Alerts",
     "title": "The Smoking Pastor Project serves meals to families in need after earning world barbecue championship",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZEw4U1hyMzJaU0VNVngtMnFrdF9lZW0tOXRHa3gwUTBSbC1MSGNocTQtbndXcy1IY3p1bXFQS1RkNWRmMDRPeC1VejVrakI3V25wdjYwamQ4ZHN3eWE0dDIzX25GSS1IREFseXBLcFlmMDF3anlwZjE3MFlHVDhvcGZ4Q2xoLU5HektGd0c2eGQwcGhJaHFsZXk0TnVGQUZseWFFNE9xM0dMZlF4b0I4ZnNWSU9aVzNGN0Znd2hSV1VHc21mM1NEaERUNkR1TE9O?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPS3NVSTltSkg5ZHgxeDI4WXgwVXZUTzJsN1VSaW5uTVpwbWZUTkF6RWFoQlJrVVBqc2Ffcl9JNUF1M0FXQXVha29FWG14SV9iUWh3NGpULUJYT3VHZFZ0NzlqUDEtZnhKaFFLYk41RlFCN2U2LWlOejVBMVFlSjdHM3lLV2kwNnlTOWw3eEtWaDkzWWNDQkw2VWtlYUVkaUdmaGx2U1BsdFBSVlJ3WkJPVnY4Y3VDMFFQR0hlRHdhb3RfRmhUMHMybEs2UnVRSGV6QTlQOFVhcUJxajJHVVhLYzB5LXZmQlpPUTlfdldn?oc=5",
     "query": "BBQ World Championship",
-    "published_at": "2026-12-23T21:24:00+00:00",
-    "time": "21:24",
-    "date": "2026-12-23",
-    "title_ko": "세계 바비큐 챔피언십 우승 스모킹 파스터 프로젝트, 도움이 필요한 가정에 식사 제공",
+    "published_at": "2026-12-24T06:57:13+00:00",
+    "time": "06:57",
+    "date": "2026-12-24",
+    "title_ko": "더 스모킹 패스터 프로젝트, 세계 바비큐 챔피언십 우승 후 어려운 이웃에 식사 제공",
     "ko_by": "gemini"
   }
 ]
