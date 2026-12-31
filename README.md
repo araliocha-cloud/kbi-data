@@ -25,7 +25,7 @@ GitHub 웹 화면에서 **Add file → Upload files**로 드래그해서 올리�
 2. 왼쪽 메뉴에서 **Secrets and variables → Actions** 클릭
 3. **New repository secret** 클릭
 4. Name: `EKAPE_SERVICE_KEY`
-5. Value: 발급받은 인증키(59676a78e6f44b90da6102f357ce10ae81350d688bf7ce47a1a910118ccd653c) 붙여넣기
+5. Value: 발급받은 인증키(62a0887b9dc3a005713be0d9b78c28a55ee1832739a15649a5f44958dce4fa75) 붙여넣기
 6. **Add secret** 클릭
 
 ### 4. 첫 실행 테스트
